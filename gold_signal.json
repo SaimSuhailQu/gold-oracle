@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-11-29T16:12:46.556406+00:00",
-  "timestamp_epoch": 1795968766,
+  "timestamp": "2026-11-29T22:43:30.865087+00:00",
+  "timestamp_epoch": 1795992210,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5137,
-  "p_down": 0.4863,
-  "signal": "LONG",
+  "p_up": 0.5163,
+  "p_down": 0.4837,
+  "signal": "FLAT",
   "raw_signal": "FLAT",
-  "size_tier": "QUARTER",
-  "size_mult": 0.25,
+  "size_tier": "FLAT",
+  "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0274,
+  "confidence": 0.0326,
   "gold_price": 3668.5,
   "composite": 0.2134,
   "calibration": {
@@ -33,49 +33,52 @@
     "cb_regime": 0.5
   },
   "decision_critic": {
-    "is_cleared_to_trade": true,
-    "size_tier": "QUARTER",
-    "size_mult": 0.25,
-    "final_audited_signal": "LONG",
+    "is_cleared_to_trade": false,
+    "size_tier": "FLAT",
+    "size_mult": 0.0,
+    "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5137,
+    "directional_probability": 0.5163,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.506,
+    "mcda_score": 0.553,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
       "ml_consensus": 0.956,
-      "news_sentiment_alignment": 0.6,
+      "news_sentiment_alignment": 0.6429,
       "technical_trend": 0.1,
-      "auction_location": 0.4
+      "auction_location": 0.6
     },
-    "fatal_flaws": [],
-    "self_criticisms": [
-      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
+    "fatal_flaws": [
+      "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
-    "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
+    "self_criticisms": [
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
+      "CRITIC WARNING: technical stack is bearish (tech_score=-0.605) against a LONG \u2014 MTF=-1.0, RSI=38.9, structure=UNKNOWN."
+    ],
+    "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5137,
+    "p_ensemble_up": 0.5163,
     "p_linear_logistic": 0.5968,
     "p_boosted_ml": 0.5529,
-    "nlp_sentiment_score": -0.6503
+    "nlp_sentiment_score": -0.6243
   },
   "ai_sentiment": {
-    "sentiment_score": 0.1,
-    "bullish_indicators": 11,
+    "sentiment_score": 0.1429,
+    "bullish_indicators": 12,
     "bearish_indicators": 9,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.1,
+      "news": 0.143,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.05
+      "blended": 0.071
     },
     "narrative_zscore": {
-      "z": -1.951,
-      "mean": 0.3805,
-      "std": 0.1694,
+      "z": -1.873,
+      "mean": 0.3823,
+      "std": 0.166,
       "n": 12
     }
   },
@@ -164,11 +167,11 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3648.62,
-    "vwap_zscore": 1.19,
-    "poc": 3648.77,
-    "vah": 3656.0,
-    "val": 3641.54,
+    "vwap": 3655.97,
+    "vwap_zscore": -1.78,
+    "poc": 3660.97,
+    "vah": 3663.77,
+    "val": 3645.95,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
@@ -185,11 +188,11 @@
     "resistance": 4157.7,
     "support": 3502.9,
     "mtf_trends": {
-      "M5": 1
+      "M5": -1
     },
-    "mtf_score": 1.0,
-    "mtf_aligned_bull": true,
-    "mtf_aligned_bear": false,
+    "mtf_score": -1.0,
+    "mtf_aligned_bull": false,
+    "mtf_aligned_bear": true,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -204,11 +207,11 @@
     },
     "candle_pattern": null,
     "session": {
-      "session": "NEW_YORK",
-      "trade_ok": true,
-      "utc_hour": 16.2
+      "session": "OFF_HOURS",
+      "trade_ok": false,
+      "utc_hour": 22.72
     },
-    "tech_score": 0.195
+    "tech_score": -0.605
   },
   "news_blackout": {
     "blocked": false,
