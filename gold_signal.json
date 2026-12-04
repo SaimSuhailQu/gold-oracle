@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-04T23:13:56.846753+00:00",
-  "timestamp_epoch": 1796426036,
+  "timestamp": "2026-12-04T23:18:47.390243+00:00",
+  "timestamp_epoch": 1796426327,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.443,
-  "p_down": 0.557,
+  "p_up": 0.4648,
+  "p_down": 0.5352,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.114,
+  "confidence": 0.0704,
   "gold_price": 3820.1,
-  "composite": -0.7387,
+  "composite": -0.745,
   "calibration": {
     "a": 0.2041,
-    "b": 0.565
+    "b": 0.5651
   },
   "factor_zscores": {
     "real_rates": -1.833,
@@ -25,7 +25,7 @@
     "fed_stance": -1.8381,
     "fear": -1.547,
     "risk_app": 0.4115,
-    "btc_comp": 3.5062,
+    "btc_comp": 3.3889,
     "etf_flow": -1.1581,
     "momentum": -1.1302,
     "curve": -0.0576,
@@ -38,14 +38,14 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.557,
+    "directional_probability": 0.5352,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.772,
+    "mcda_score": 0.739,
     "mcda_criteria_scores": {
       "macro_alignment": 0.75,
-      "ml_consensus": 0.96,
-      "news_sentiment_alignment": 0.2143,
+      "ml_consensus": 0.959,
+      "news_sentiment_alignment": 0.0,
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
@@ -53,32 +53,31 @@
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.549) against a SHORT."
+      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.443,
-    "p_linear_logistic": 0.479,
+    "p_ensemble_up": 0.4648,
+    "p_linear_logistic": 0.4782,
     "p_boosted_ml": 0.5193,
-    "nlp_sentiment_score": -0.5257
+    "nlp_sentiment_score": -0.3033
   },
   "ai_sentiment": {
-    "sentiment_score": 0.2857,
-    "bullish_indicators": 9,
-    "bearish_indicators": 5,
+    "sentiment_score": 0.5385,
+    "bullish_indicators": 10,
+    "bearish_indicators": 3,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.286,
+      "news": 0.538,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.143
+      "blended": 0.269
     },
     "narrative_zscore": {
-      "z": -1.577,
-      "mean": 0.3883,
-      "std": 0.1557,
+      "z": -0.91,
+      "mean": 0.3988,
+      "std": 0.1424,
       "n": 12
     }
   },
@@ -140,11 +139,11 @@
   "factors": {
     "real_rates": -0.0959,
     "nom_yield": -0.1103,
-    "dollar": -0.2401,
+    "dollar": -0.24,
     "fed_stance": -0.2914,
     "fear": -0.1223,
     "risk_app": 0.0464,
-    "btc_comp": 0.195,
+    "btc_comp": 0.1887,
     "etf_flow": -0.0278,
     "momentum": -0.0168,
     "curve": -0.0,
@@ -158,17 +157,17 @@
     "fed_stance": 0.1585,
     "fear": 0.0791,
     "risk_app": 0.1129,
-    "btc_comp": 0.0556,
+    "btc_comp": 0.0557,
     "etf_flow": 0.024,
     "momentum": 0.0148,
     "curve": 0.0,
-    "duration": 0.1725,
+    "duration": 0.1724,
     "cb_regime": 0.0354
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3735.03,
-    "vwap_zscore": -0.16,
+    "vwap": 3734.94,
+    "vwap_zscore": 0.0,
     "poc": 3756.85,
     "vah": 3761.66,
     "val": 3649.35,
@@ -188,11 +187,11 @@
     "resistance": 3731.3,
     "support": 3594.8,
     "mtf_trends": {
-      "M5": 1
+      "M5": -1
     },
-    "mtf_score": 1.0,
-    "mtf_aligned_bull": true,
-    "mtf_aligned_bear": false,
+    "mtf_score": -1.0,
+    "mtf_aligned_bull": false,
+    "mtf_aligned_bear": true,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -209,9 +208,9 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 23.22
+      "utc_hour": 23.3
     },
-    "tech_score": 0.549
+    "tech_score": -0.251
   },
   "news_blackout": {
     "blocked": false,
