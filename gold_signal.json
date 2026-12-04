@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-04T23:38:55.928668+00:00",
-  "timestamp_epoch": 1796427535,
+  "timestamp": "2026-12-04T23:43:52.840838+00:00",
+  "timestamp_epoch": 1796427832,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4647,
-  "p_down": 0.5353,
+  "p_up": 0.4643,
+  "p_down": 0.5357,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0706,
+  "confidence": 0.0714,
   "gold_price": 3820.1,
-  "composite": -0.7456,
+  "composite": -0.7508,
   "calibration": {
     "a": 0.2041,
     "b": 0.5651
@@ -25,7 +25,7 @@
     "fed_stance": -1.8381,
     "fear": -1.547,
     "risk_app": 0.4115,
-    "btc_comp": 3.3775,
+    "btc_comp": 3.2806,
     "etf_flow": -1.1581,
     "momentum": -1.1302,
     "curve": -0.0576,
@@ -38,13 +38,13 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5353,
+    "directional_probability": 0.5357,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.739,
     "mcda_criteria_scores": {
       "macro_alignment": 0.75,
-      "ml_consensus": 0.959,
+      "ml_consensus": 0.958,
       "news_sentiment_alignment": 0.0,
       "technical_trend": 1.0,
       "auction_location": 0.8
@@ -58,8 +58,8 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4647,
-    "p_linear_logistic": 0.4781,
+    "p_ensemble_up": 0.4643,
+    "p_linear_logistic": 0.4774,
     "p_boosted_ml": 0.5193,
     "nlp_sentiment_score": -0.3033
   },
@@ -143,7 +143,7 @@
     "fed_stance": -0.2914,
     "fear": -0.1223,
     "risk_app": 0.0464,
-    "btc_comp": 0.1881,
+    "btc_comp": 0.1829,
     "etf_flow": -0.0278,
     "momentum": -0.0168,
     "curve": -0.0,
@@ -166,8 +166,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3735.52,
-    "vwap_zscore": 0.31,
+    "vwap": 3735.78,
+    "vwap_zscore": 0.4,
     "poc": 3756.85,
     "vah": 3761.66,
     "val": 3649.35,
@@ -204,13 +204,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BULLISH",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 23.63
+      "utc_hour": 23.72
     },
-    "tech_score": -0.15
+    "tech_score": -0.251
   },
   "news_blackout": {
     "blocked": false,
