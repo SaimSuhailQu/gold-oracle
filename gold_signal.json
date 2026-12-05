@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-05T09:28:47.377410+00:00",
-  "timestamp_epoch": 1796462927,
+  "timestamp": "2026-12-05T09:34:04.322526+00:00",
+  "timestamp_epoch": 1796463244,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4646,
-  "p_down": 0.5354,
+  "p_up": 0.4398,
+  "p_down": 0.5602,
   "signal": "SHORT",
   "raw_signal": "SHORT",
   "size_tier": "FULL",
   "size_mult": 1.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0708,
+  "confidence": 0.1204,
   "gold_price": 3783.3,
   "composite": -0.7495,
   "calibration": {
@@ -38,44 +38,45 @@
     "size_mult": 1.0,
     "final_audited_signal": "SHORT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5354,
+    "directional_probability": 0.5602,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.739,
+    "mcda_score": 0.777,
     "mcda_criteria_scores": {
       "macro_alignment": 0.75,
       "ml_consensus": 0.959,
-      "news_sentiment_alignment": 0.0,
+      "news_sentiment_alignment": 0.25,
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
     "fatal_flaws": [],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
+      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.439) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4646,
+    "p_ensemble_up": 0.4398,
     "p_linear_logistic": 0.4779,
     "p_boosted_ml": 0.5193,
-    "nlp_sentiment_score": -0.3033
+    "nlp_sentiment_score": -0.552
   },
   "ai_sentiment": {
-    "sentiment_score": 0.5385,
+    "sentiment_score": 0.25,
     "bullish_indicators": 10,
-    "bearish_indicators": 3,
+    "bearish_indicators": 6,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.538,
+      "news": 0.25,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.269
+      "blended": 0.125
     },
     "narrative_zscore": {
-      "z": -0.91,
-      "mean": 0.3988,
-      "std": 0.1424,
+      "z": -1.656,
+      "mean": 0.3868,
+      "std": 0.1581,
       "n": 12
     }
   },
@@ -164,8 +165,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3751.13,
-    "vwap_zscore": 0.26,
+    "vwap": 3751.06,
+    "vwap_zscore": 0.32,
     "poc": 3762.69,
     "vah": 3764.95,
     "val": 3733.25,
@@ -185,11 +186,11 @@
     "resistance": 3731.3,
     "support": 3594.8,
     "mtf_trends": {
-      "M5": -1
+      "M5": 1
     },
-    "mtf_score": -1.0,
-    "mtf_aligned_bull": false,
-    "mtf_aligned_bear": true,
+    "mtf_score": 1.0,
+    "mtf_aligned_bull": true,
+    "mtf_aligned_bear": false,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -206,9 +207,9 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 9.47
+      "utc_hour": 9.57
     },
-    "tech_score": -0.362
+    "tech_score": 0.439
   },
   "news_blackout": {
     "blocked": false,
