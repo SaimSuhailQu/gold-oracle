@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-06T23:08:50.734318+00:00",
-  "timestamp_epoch": 1796598530,
+  "timestamp": "2026-12-06T23:13:37.866346+00:00",
+  "timestamp_epoch": 1796598817,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4779,
@@ -41,20 +41,20 @@
     "directional_probability": 0.5221,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.739,
+    "mcda_score": 0.779,
     "mcda_criteria_scores": {
       "macro_alignment": 0.75,
       "ml_consensus": 0.959,
       "news_sentiment_alignment": 0.0,
       "technical_trend": 1.0,
-      "auction_location": 0.8
+      "auction_location": 1.0
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.439) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.538) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -167,23 +167,23 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3761.01,
-    "vwap_zscore": 0.96,
-    "poc": 3753.09,
-    "vah": 3771.87,
-    "val": 3752.87,
+    "vwap": 3762.31,
+    "vwap_zscore": 2.86,
+    "poc": 3753.74,
+    "vah": 3772.02,
+    "val": 3753.48,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3770.26,
-    "ema50": 3945.17,
-    "ema200": 4190.58,
+    "ema20": 3771.5,
+    "ema50": 3938.82,
+    "ema200": 4186.53,
     "rsi14": 47.7,
-    "macd_hist": 20.396,
+    "macd_hist": 26.049,
     "macd_bullish": true,
-    "adx14": 34.2,
-    "atr14": 117.75,
+    "adx14": 32.9,
+    "atr14": 112.46,
     "trend_strong": true,
     "resistance": 3731.3,
     "support": 3594.8,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "BEARISH_ENGULFING",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 23.13
+      "utc_hour": 23.22
     },
-    "tech_score": 0.439
+    "tech_score": 0.538
   },
   "news_blackout": {
     "blocked": false,
