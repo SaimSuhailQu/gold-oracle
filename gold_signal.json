@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-06T11:29:04.137729+00:00",
-  "timestamp_epoch": 1796556544,
+  "timestamp": "2026-12-06T11:34:09.109440+00:00",
+  "timestamp_epoch": 1796556849,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4384,
-  "p_down": 0.5616,
+  "p_up": 0.4461,
+  "p_down": 0.5539,
   "signal": "SHORT",
   "raw_signal": "SHORT",
   "size_tier": "FULL",
   "size_mult": 1.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.1232,
+  "confidence": 0.1078,
   "gold_price": 3783.3,
   "composite": -0.7495,
   "calibration": {
@@ -38,14 +38,14 @@
     "size_mult": 1.0,
     "final_audited_signal": "SHORT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5616,
+    "directional_probability": 0.5539,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.78,
+    "mcda_score": 0.764,
     "mcda_criteria_scores": {
       "macro_alignment": 0.75,
       "ml_consensus": 0.959,
-      "news_sentiment_alignment": 0.2692,
+      "news_sentiment_alignment": 0.16670000000000001,
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
@@ -57,26 +57,26 @@
     "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4384,
+    "p_ensemble_up": 0.4461,
     "p_linear_logistic": 0.4779,
     "p_boosted_ml": 0.5193,
-    "nlp_sentiment_score": -0.5657
+    "nlp_sentiment_score": -0.4883
   },
   "ai_sentiment": {
-    "sentiment_score": 0.2308,
+    "sentiment_score": 0.3333,
     "bullish_indicators": 8,
-    "bearish_indicators": 5,
+    "bearish_indicators": 4,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.231,
+      "news": 0.333,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.115
+      "blended": 0.167
     },
     "narrative_zscore": {
-      "z": -1.697,
-      "mean": 0.386,
-      "std": 0.1594,
+      "z": -1.465,
+      "mean": 0.3903,
+      "std": 0.1527,
       "n": 12
     }
   },
@@ -165,11 +165,11 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3751.8,
-    "vwap_zscore": 1.32,
-    "poc": 3755.6,
-    "vah": 3755.76,
-    "val": 3744.24,
+    "vwap": 3752.5,
+    "vwap_zscore": 1.1,
+    "poc": 3755.7,
+    "vah": 3755.85,
+    "val": 3744.26,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.4
   },
@@ -207,7 +207,7 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 11.48
+      "utc_hour": 11.57
     },
     "tech_score": 0.638
   },
