@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-06T06:58:46.756404+00:00",
-  "timestamp_epoch": 1796540326,
+  "timestamp": "2026-12-06T07:04:05.629703+00:00",
+  "timestamp_epoch": 1796540645,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4384,
   "p_down": 0.5616,
-  "signal": "FLAT",
+  "signal": "SHORT",
   "raw_signal": "SHORT",
-  "size_tier": "FLAT",
-  "size_mult": 0.0,
+  "size_tier": "FULL",
+  "size_mult": 1.0,
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.1232,
@@ -33,10 +33,10 @@
     "cb_regime": 0.5
   },
   "decision_critic": {
-    "is_cleared_to_trade": false,
-    "size_tier": "FLAT",
-    "size_mult": 0.0,
-    "final_audited_signal": "FLAT",
+    "is_cleared_to_trade": true,
+    "size_tier": "FULL",
+    "size_mult": 1.0,
+    "final_audited_signal": "SHORT",
     "evaluated_direction": "SHORT",
     "directional_probability": 0.5616,
     "min_required_probability": 0.53,
@@ -49,14 +49,12 @@
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
-    "fatal_flaws": [
-      "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
-    ],
+    "fatal_flaws": [],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.638) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.538) against a SHORT."
     ],
-    "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
+    "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
   "ensemble_ml": {
     "p_ensemble_up": 0.4384,
@@ -167,8 +165,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3750.03,
-    "vwap_zscore": 1.1,
+    "vwap": 3750.07,
+    "vwap_zscore": 1.17,
     "poc": 3755.32,
     "vah": 3755.92,
     "val": 3744.16,
@@ -205,13 +203,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BULLISH",
+    "candle_pattern": null,
     "session": {
-      "session": "ASIAN",
-      "trade_ok": false,
-      "utc_hour": 6.97
+      "session": "LONDON",
+      "trade_ok": true,
+      "utc_hour": 7.07
     },
-    "tech_score": 0.638
+    "tech_score": 0.538
   },
   "news_blackout": {
     "blocked": false,
