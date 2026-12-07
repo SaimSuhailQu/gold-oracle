@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-07T10:44:00.015424+00:00",
-  "timestamp_epoch": 1796640240,
+  "timestamp": "2026-12-07T10:49:06.062073+00:00",
+  "timestamp_epoch": 1796640546,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4963,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0074,
-  "gold_price": 3798.3,
+  "gold_price": 3795.0,
   "composite": -0.7495,
   "calibration": {
     "a": 0.2041,
@@ -51,8 +51,7 @@
     },
     "fatal_flaws": [],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.543) against a SHORT."
+      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
     ],
     "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
   },
@@ -165,8 +164,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3761.3,
-    "vwap_zscore": -1.31,
+    "vwap": 3761.2,
+    "vwap_zscore": -1.29,
     "poc": 3780.11,
     "vah": 3784.76,
     "val": 3732.98,
@@ -174,11 +173,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3772.93,
-    "ema50": 3939.41,
-    "ema200": 4186.68,
-    "rsi14": 48.7,
-    "macd_hist": 27.006,
+    "ema20": 3772.62,
+    "ema50": 3939.28,
+    "ema200": 4186.64,
+    "rsi14": 48.5,
+    "macd_hist": 26.796,
     "macd_bullish": true,
     "adx14": 32.6,
     "atr14": 114.33,
@@ -186,11 +185,11 @@
     "resistance": 3731.3,
     "support": 3594.8,
     "mtf_trends": {
-      "M5": 1
+      "M5": -1
     },
-    "mtf_score": 1.0,
-    "mtf_aligned_bull": true,
-    "mtf_aligned_bear": false,
+    "mtf_score": -1.0,
+    "mtf_aligned_bull": false,
+    "mtf_aligned_bear": true,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -207,9 +206,9 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 10.73
+      "utc_hour": 10.82
     },
-    "tech_score": 0.543
+    "tech_score": -0.258
   },
   "news_blackout": {
     "blocked": false,
