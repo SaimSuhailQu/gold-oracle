@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-07T00:38:47.645638+00:00",
-  "timestamp_epoch": 1796603927,
+  "timestamp": "2026-12-07T00:44:12.473875+00:00",
+  "timestamp_epoch": 1796604252,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4747,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0506,
-  "gold_price": 3844.5,
+  "gold_price": 3846.4,
   "composite": -0.7495,
   "calibration": {
     "a": 0.2041,
@@ -54,7 +54,7 @@
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.557) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.458) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -167,23 +167,23 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3772.91,
-    "vwap_zscore": 1.44,
-    "poc": 3780.24,
-    "vah": 3784.25,
-    "val": 3754.4,
+    "vwap": 3773.24,
+    "vwap_zscore": 0.69,
+    "poc": 3780.38,
+    "vah": 3782.17,
+    "val": 3754.9,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3777.33,
-    "ema50": 3941.22,
-    "ema200": 4187.14,
-    "rsi14": 51.5,
-    "macd_hist": 29.955,
+    "ema20": 3777.51,
+    "ema50": 3941.29,
+    "ema200": 4187.16,
+    "rsi14": 51.6,
+    "macd_hist": 30.076,
     "macd_bullish": true,
-    "adx14": 32.7,
-    "atr14": 113.71,
+    "adx14": 32.6,
+    "atr14": 113.95,
     "trend_strong": true,
     "resistance": 3731.3,
     "support": 3594.8,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 0.63
+      "utc_hour": 0.73
     },
-    "tech_score": 0.557
+    "tech_score": 0.458
   },
   "news_blackout": {
     "blocked": false,
