@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-07T17:08:56.134390+00:00",
-  "timestamp_epoch": 1796663336,
+  "timestamp": "2026-12-07T17:13:53.969155+00:00",
+  "timestamp_epoch": 1796663633,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5299,
-  "p_down": 0.4701,
+  "p_up": 0.5289,
+  "p_down": 0.4711,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0598,
-  "gold_price": 3782.2,
-  "composite": -0.5486,
+  "confidence": 0.0578,
+  "gold_price": 3782.9,
+  "composite": -0.5595,
   "calibration": {
     "a": 0.2035,
     "b": 0.5645
   },
   "factor_zscores": {
-    "real_rates": -1.7986,
-    "nom_yield": -0.4431,
-    "dollar": -1.3381,
-    "fed_stance": -1.8334,
-    "fear": -0.5402,
-    "risk_app": 0.7656,
-    "btc_comp": 2.9259,
-    "etf_flow": -1.1401,
-    "momentum": -1.2,
-    "curve": -0.1901,
-    "duration": -0.5651,
+    "real_rates": -1.7939,
+    "nom_yield": -0.4651,
+    "dollar": -1.3488,
+    "fed_stance": -1.8605,
+    "fear": -0.5674,
+    "risk_app": 0.7578,
+    "btc_comp": 2.9407,
+    "etf_flow": -1.1402,
+    "momentum": -1.1986,
+    "curve": -0.1848,
+    "duration": -0.5619,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,13 +38,13 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5299,
+    "directional_probability": 0.5289,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.585,
     "mcda_criteria_scores": {
       "macro_alignment": 0.25,
-      "ml_consensus": 0.988,
+      "ml_consensus": 0.987,
       "news_sentiment_alignment": 1.5,
       "technical_trend": 0.1,
       "auction_location": 0.4
@@ -58,14 +58,14 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5299,
-    "p_linear_logistic": 0.5055,
+    "p_ensemble_up": 0.5289,
+    "p_linear_logistic": 0.5038,
     "p_boosted_ml": 0.517,
     "nlp_sentiment_score": 0.1963
   },
   "ai_sentiment": {
     "sentiment_score": 1.0,
-    "bullish_indicators": 8,
+    "bullish_indicators": 6,
     "bearish_indicators": 0,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
@@ -130,29 +130,29 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3972.93,
+  "ma50": 3972.94,
   "ma200": 4377.29,
-  "atr14": 66.89,
-  "sl_dollars": 133.77,
-  "tp_dollars": 234.1,
+  "atr14": 66.84,
+  "sl_dollars": 133.67,
+  "tp_dollars": 233.93,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0954,
-    "nom_yield": -0.0782,
-    "dollar": -0.1589,
-    "fed_stance": -0.2913,
-    "fear": -0.0428,
-    "risk_app": 0.086,
-    "btc_comp": 0.1584,
+    "real_rates": -0.0951,
+    "nom_yield": -0.0821,
+    "dollar": -0.1601,
+    "fed_stance": -0.2956,
+    "fear": -0.045,
+    "risk_app": 0.0852,
+    "btc_comp": 0.1592,
     "etf_flow": -0.028,
-    "momentum": -0.0185,
+    "momentum": -0.0184,
     "curve": -0.0,
-    "duration": -0.0974,
+    "duration": -0.0969,
     "cb_regime": 0.0174
   },
   "model_weights": {
     "real_rates": 0.053,
-    "nom_yield": 0.1764,
+    "nom_yield": 0.1765,
     "dollar": 0.1187,
     "fed_stance": 0.1589,
     "fear": 0.0793,
@@ -167,7 +167,7 @@
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
     "vwap": 3739.82,
-    "vwap_zscore": -0.33,
+    "vwap_zscore": -0.41,
     "poc": 3737.19,
     "vah": 3761.62,
     "val": 3725.21,
@@ -175,11 +175,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3771.4,
-    "ema50": 3938.78,
+    "ema20": 3771.46,
+    "ema50": 3938.8,
     "ema200": 4186.52,
     "rsi14": 47.7,
-    "macd_hist": 25.979,
+    "macd_hist": 26.024,
     "macd_bullish": true,
     "adx14": 32.6,
     "atr14": 114.54,
@@ -204,13 +204,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BULLISH",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 17.13
+      "utc_hour": 17.22
     },
-    "tech_score": -0.262
+    "tech_score": -0.162
   },
   "news_blackout": {
     "blocked": false,
