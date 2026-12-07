@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-07T15:18:53.187162+00:00",
-  "timestamp_epoch": 1796656733,
+  "timestamp": "2026-12-07T15:24:01.660872+00:00",
+  "timestamp_epoch": 1796657041,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5289,
-  "p_down": 0.4711,
+  "p_up": 0.5279,
+  "p_down": 0.4721,
   "signal": "LONG",
   "raw_signal": "LONG",
   "size_tier": "QUARTER",
   "size_mult": 0.25,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0578,
-  "gold_price": 3803.9,
-  "composite": -0.57,
+  "confidence": 0.0558,
+  "gold_price": 3805.4,
+  "composite": -0.5845,
   "calibration": {
     "a": 0.2035,
     "b": 0.5646
   },
   "factor_zscores": {
-    "real_rates": -1.8068,
-    "nom_yield": -0.4762,
-    "dollar": -1.3812,
+    "real_rates": -1.8545,
+    "nom_yield": -0.4651,
+    "dollar": -1.3814,
     "fed_stance": -1.7972,
-    "fear": -0.7305,
-    "risk_app": 0.7132,
-    "btc_comp": 2.9767,
-    "etf_flow": -1.1228,
-    "momentum": -1.156,
-    "curve": -0.1377,
-    "duration": -0.5567,
+    "fear": -0.7508,
+    "risk_app": 0.6819,
+    "btc_comp": 2.9721,
+    "etf_flow": -1.1235,
+    "momentum": -1.153,
+    "curve": -0.1482,
+    "duration": -0.6061,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,13 +38,13 @@
     "size_mult": 0.25,
     "final_audited_signal": "LONG",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5289,
+    "directional_probability": 0.5279,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.585,
     "mcda_criteria_scores": {
       "macro_alignment": 0.25,
-      "ml_consensus": 0.987,
+      "ml_consensus": 0.985,
       "news_sentiment_alignment": 1.5,
       "technical_trend": 0.1,
       "auction_location": 0.4
@@ -56,14 +56,14 @@
     "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5289,
-    "p_linear_logistic": 0.5039,
+    "p_ensemble_up": 0.5279,
+    "p_linear_logistic": 0.5022,
     "p_boosted_ml": 0.517,
     "nlp_sentiment_score": 0.1963
   },
   "ai_sentiment": {
     "sentiment_score": 1.0,
-    "bullish_indicators": 10,
+    "bullish_indicators": 11,
     "bearish_indicators": 0,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
@@ -128,24 +128,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3973.36,
-  "ma200": 4377.39,
-  "atr14": 68.28,
-  "sl_dollars": 136.56,
-  "tp_dollars": 238.97,
+  "ma50": 3973.39,
+  "ma200": 4377.4,
+  "atr14": 68.39,
+  "sl_dollars": 136.77,
+  "tp_dollars": 239.35,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0958,
-    "nom_yield": -0.084,
+    "real_rates": -0.0984,
+    "nom_yield": -0.0821,
     "dollar": -0.164,
     "fed_stance": -0.2855,
-    "fear": -0.0579,
-    "risk_app": 0.0802,
-    "btc_comp": 0.1611,
+    "fear": -0.0596,
+    "risk_app": 0.0766,
+    "btc_comp": 0.1608,
     "etf_flow": -0.0276,
-    "momentum": -0.0178,
+    "momentum": -0.0177,
     "curve": -0.0,
-    "duration": -0.096,
+    "duration": -0.1045,
     "cb_regime": 0.0174
   },
   "model_weights": {
@@ -164,8 +164,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3740.04,
-    "vwap_zscore": 0.88,
+    "vwap": 3740.03,
+    "vwap_zscore": 0.34,
     "poc": 3737.19,
     "vah": 3761.62,
     "val": 3725.21,
@@ -173,11 +173,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3773.46,
-    "ema50": 3939.63,
-    "ema200": 4186.73,
-    "rsi14": 49.1,
-    "macd_hist": 27.364,
+    "ema20": 3773.61,
+    "ema50": 3939.68,
+    "ema200": 4186.75,
+    "rsi14": 49.2,
+    "macd_hist": 27.459,
     "macd_bullish": true,
     "adx14": 32.6,
     "atr14": 114.54,
@@ -206,9 +206,9 @@
     "session": {
       "session": "NEW_YORK",
       "trade_ok": true,
-      "utc_hour": 15.3
+      "utc_hour": 15.4
     },
-    "tech_score": 0.545
+    "tech_score": 0.546
   },
   "news_blackout": {
     "blocked": false,
