@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-07T22:58:41.681475+00:00",
-  "timestamp_epoch": 1796684321,
+  "timestamp": "2026-12-07T23:04:10.064326+00:00",
+  "timestamp_epoch": 1796684650,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4828,
-  "p_down": 0.5172,
+  "p_up": 0.5311,
+  "p_down": 0.4689,
   "signal": "FLAT",
-  "raw_signal": "FLAT",
+  "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0344,
+  "confidence": 0.0622,
   "gold_price": 3805.7,
-  "composite": -0.5246,
+  "composite": -0.5243,
   "calibration": {
     "a": 0.2035,
     "b": 0.5645
@@ -25,7 +25,7 @@
     "fed_stance": -1.8334,
     "fear": -0.6059,
     "risk_app": 0.785,
-    "btc_comp": 2.9046,
+    "btc_comp": 2.9109,
     "etf_flow": -1.151,
     "momentum": -1.1524,
     "curve": -0.232,
@@ -37,48 +37,48 @@
     "size_tier": "FLAT",
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
-    "evaluated_direction": "SHORT",
-    "directional_probability": 0.5172,
+    "evaluated_direction": "LONG",
+    "directional_probability": 0.5311,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.786,
+    "mcda_score": 0.586,
     "mcda_criteria_scores": {
-      "macro_alignment": 0.75,
+      "macro_alignment": 0.25,
       "ml_consensus": 0.991,
-      "news_sentiment_alignment": 0.0,
-      "technical_trend": 1.0,
-      "auction_location": 1.0
+      "news_sentiment_alignment": 1.5,
+      "technical_trend": 0.1,
+      "auction_location": 0.4
     },
     "fatal_flaws": [
+      "FATAL MICROSTRUCTURE FLAW: Price is overextended at +2.0 standard deviations above VWAP; high risk of mean reversion.",
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.546) against a SHORT."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4828,
+    "p_ensemble_up": 0.5311,
     "p_linear_logistic": 0.5076,
     "p_boosted_ml": 0.517,
-    "nlp_sentiment_score": -0.2863
+    "nlp_sentiment_score": 0.1963
   },
   "ai_sentiment": {
-    "sentiment_score": 0.5556,
-    "bullish_indicators": 7,
-    "bearish_indicators": 2,
+    "sentiment_score": 1.0,
+    "bullish_indicators": 9,
+    "bearish_indicators": 0,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.556,
+      "news": 1.0,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.278
+      "blended": 0.5
     },
     "narrative_zscore": {
-      "z": -0.859,
-      "mean": 0.3995,
-      "std": 0.1418,
+      "z": 0.589,
+      "mean": 0.4181,
+      "std": 0.1392,
       "n": 12
     }
   },
@@ -144,7 +144,7 @@
     "fed_stance": -0.2913,
     "fear": -0.048,
     "risk_app": 0.0882,
-    "btc_comp": 0.1573,
+    "btc_comp": 0.1576,
     "etf_flow": -0.0283,
     "momentum": -0.0177,
     "curve": -0.0,
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3735.07,
-    "vwap_zscore": 1.94,
+    "vwap": 3735.2,
+    "vwap_zscore": 2.06,
     "poc": 3725.72,
     "vah": 3757.16,
     "val": 3723.87,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "BULLISH_ENGULFING",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 22.97
+      "utc_hour": 23.07
     },
-    "tech_score": 0.546
+    "tech_score": 0.646
   },
   "news_blackout": {
     "blocked": false,
