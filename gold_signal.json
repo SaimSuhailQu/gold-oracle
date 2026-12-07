@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-07T20:54:04.501146+00:00",
-  "timestamp_epoch": 1796676844,
+  "timestamp": "2026-12-07T20:58:52.797034+00:00",
+  "timestamp_epoch": 1796677132,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5314,
-  "p_down": 0.4686,
+  "p_up": 0.5321,
+  "p_down": 0.4679,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0628,
-  "gold_price": 3805.4,
-  "composite": -0.521,
+  "confidence": 0.0642,
+  "gold_price": 3801.5,
+  "composite": -0.5174,
   "calibration": {
     "a": 0.2035,
     "b": 0.5645
   },
   "factor_zscores": {
-    "real_rates": -1.7146,
+    "real_rates": -1.6866,
     "nom_yield": -0.3989,
-    "dollar": -1.3576,
+    "dollar": -1.3488,
     "fed_stance": -1.8334,
-    "fear": -0.5379,
-    "risk_app": 0.793,
-    "btc_comp": 2.9239,
-    "etf_flow": -1.149,
-    "momentum": -1.153,
+    "fear": -0.6014,
+    "risk_app": 0.7976,
+    "btc_comp": 2.9147,
+    "etf_flow": -1.1498,
+    "momentum": -1.1609,
     "curve": -0.232,
-    "duration": -0.484,
+    "duration": -0.4477,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,18 +38,19 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5314,
+    "directional_probability": 0.5321,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.586,
     "mcda_criteria_scores": {
       "macro_alignment": 0.25,
-      "ml_consensus": 0.991,
+      "ml_consensus": 0.992,
       "news_sentiment_alignment": 1.5,
       "technical_trend": 0.1,
       "auction_location": 0.4
     },
     "fatal_flaws": [
+      "FATAL MICROSTRUCTURE FLAW: Price is overextended at +2.0 standard deviations above VWAP; high risk of mean reversion.",
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
@@ -58,8 +59,8 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5314,
-    "p_linear_logistic": 0.5081,
+    "p_ensemble_up": 0.5321,
+    "p_linear_logistic": 0.5093,
     "p_boosted_ml": 0.517,
     "nlp_sentiment_score": 0.1963
   },
@@ -130,24 +131,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3973.39,
-  "ma200": 4377.4,
-  "atr14": 68.39,
-  "sl_dollars": 136.77,
-  "tp_dollars": 239.35,
+  "ma50": 3973.32,
+  "ma200": 4377.38,
+  "atr14": 68.11,
+  "sl_dollars": 136.21,
+  "tp_dollars": 238.38,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0909,
+    "real_rates": -0.0894,
     "nom_yield": -0.0704,
-    "dollar": -0.1612,
+    "dollar": -0.1602,
     "fed_stance": -0.2913,
-    "fear": -0.0426,
-    "risk_app": 0.0891,
-    "btc_comp": 0.1583,
+    "fear": -0.0477,
+    "risk_app": 0.0896,
+    "btc_comp": 0.1578,
     "etf_flow": -0.0282,
-    "momentum": -0.0177,
+    "momentum": -0.0178,
     "curve": -0.0,
-    "duration": -0.0835,
+    "duration": -0.0772,
     "cb_regime": 0.0174
   },
   "model_weights": {
@@ -166,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3735.19,
-    "vwap_zscore": 1.96,
+    "vwap": 3735.1,
+    "vwap_zscore": 2.22,
     "poc": 3723.79,
     "vah": 3742.18,
     "val": 3723.36,
@@ -175,11 +176,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3773.61,
-    "ema50": 3939.68,
-    "ema200": 4186.75,
-    "rsi14": 49.2,
-    "macd_hist": 27.459,
+    "ema20": 3773.23,
+    "ema50": 3939.53,
+    "ema200": 4186.71,
+    "rsi14": 48.9,
+    "macd_hist": 27.211,
     "macd_bullish": true,
     "adx14": 32.6,
     "atr14": 114.78,
@@ -208,9 +209,9 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 20.9
+      "utc_hour": 20.97
     },
-    "tech_score": 0.546
+    "tech_score": 0.544
   },
   "news_blackout": {
     "blocked": false,
