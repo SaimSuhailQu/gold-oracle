@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T10:38:58.802612+00:00",
-  "timestamp_epoch": 1796726338,
+  "timestamp": "2026-12-08T10:43:54.094523+00:00",
+  "timestamp_epoch": 1796726634,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5313,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0626,
-  "gold_price": 3807.7,
+  "gold_price": 3807.9,
   "composite": -0.5232,
   "calibration": {
     "a": 0.2035,
@@ -51,7 +51,8 @@
     },
     "fatal_flaws": [],
     "self_criticisms": [
-      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
+      "CRITIC WARNING: technical stack is bearish (tech_score=-0.353) against a LONG \u2014 MTF=-1.0, RSI=49.4, structure=UNKNOWN."
     ],
     "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
@@ -164,20 +165,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3757.59,
-    "vwap_zscore": 0.39,
+    "vwap": 3757.51,
+    "vwap_zscore": -0.54,
     "poc": 3758.43,
     "vah": 3765.56,
-    "val": 3755.38,
+    "val": 3751.98,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3775.08,
-    "ema50": 3933.73,
-    "ema200": 4182.77,
+    "ema20": 3775.1,
+    "ema50": 3933.74,
+    "ema200": 4182.78,
     "rsi14": 49.4,
-    "macd_hist": 30.822,
+    "macd_hist": 30.835,
     "macd_bullish": true,
     "adx14": 31.1,
     "atr14": 109.17,
@@ -185,11 +186,11 @@
     "resistance": 3731.3,
     "support": 3594.8,
     "mtf_trends": {
-      "M5": 1
+      "M5": -1
     },
-    "mtf_score": 1.0,
-    "mtf_aligned_bull": true,
-    "mtf_aligned_bear": false,
+    "mtf_score": -1.0,
+    "mtf_aligned_bull": false,
+    "mtf_aligned_bear": true,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -202,13 +203,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 10.63
+      "utc_hour": 10.72
     },
-    "tech_score": 0.547
+    "tech_score": -0.353
   },
   "news_blackout": {
     "blocked": false,
