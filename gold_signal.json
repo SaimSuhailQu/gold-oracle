@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-08T20:13:53.573207+00:00",
-  "timestamp_epoch": 1796760833,
+  "timestamp": "2026-12-08T20:19:07.901388+00:00",
+  "timestamp_epoch": 1796761147,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5331,
-  "p_down": 0.4669,
+  "p_up": 0.5332,
+  "p_down": 0.4668,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0662,
-  "gold_price": 3787.1,
-  "composite": -0.4126,
+  "confidence": 0.0664,
+  "gold_price": 3788.9,
+  "composite": -0.4173,
   "calibration": {
     "a": 0.2029,
     "b": 0.5637
   },
   "factor_zscores": {
-    "real_rates": -1.4044,
-    "nom_yield": -0.358,
-    "dollar": -1.7432,
+    "real_rates": -1.4276,
+    "nom_yield": -0.369,
+    "dollar": -1.7285,
     "fed_stance": -1.6373,
-    "fear": 0.3438,
-    "risk_app": 1.2761,
-    "btc_comp": 2.7984,
-    "etf_flow": -1.1332,
-    "momentum": -1.0804,
-    "curve": -0.3273,
-    "duration": -0.543,
+    "fear": 0.3302,
+    "risk_app": 1.2828,
+    "btc_comp": 2.8009,
+    "etf_flow": -1.1336,
+    "momentum": -1.0767,
+    "curve": -0.3168,
+    "duration": -0.5612,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,16 +38,16 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5331,
+    "directional_probability": 0.5332,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.645,
+    "mcda_score": 0.605,
     "mcda_criteria_scores": {
       "macro_alignment": 0.3333333333333333,
       "ml_consensus": 0.981,
       "news_sentiment_alignment": 1.5,
       "technical_trend": 0.1,
-      "auction_location": 0.6
+      "auction_location": 0.4
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
@@ -59,7 +59,7 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5331,
+    "p_ensemble_up": 0.5332,
     "p_linear_logistic": 0.5056,
     "p_boosted_ml": 0.5248,
     "nlp_sentiment_score": 0.1963
@@ -131,24 +131,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3965.36,
+  "ma50": 3965.39,
   "ma200": 4370.11,
-  "atr14": 66.28,
-  "sl_dollars": 132.56,
-  "tp_dollars": 231.98,
+  "atr14": 66.41,
+  "sl_dollars": 132.81,
+  "tp_dollars": 232.42,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0752,
-    "nom_yield": -0.0632,
-    "dollar": -0.2082,
+    "real_rates": -0.0765,
+    "nom_yield": -0.0651,
+    "dollar": -0.2064,
     "fed_stance": -0.2609,
-    "fear": 0.0272,
-    "risk_app": 0.1426,
-    "btc_comp": 0.1474,
-    "etf_flow": -0.0284,
+    "fear": 0.0261,
+    "risk_app": 0.1433,
+    "btc_comp": 0.1475,
+    "etf_flow": -0.0285,
     "momentum": -0.0171,
     "curve": -0.0,
-    "duration": -0.0937,
+    "duration": -0.0968,
     "cb_regime": 0.0171
   },
   "model_weights": {
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3751.76,
-    "vwap_zscore": -1.7,
+    "vwap": 3751.6,
+    "vwap_zscore": -1.39,
     "poc": 3746.18,
     "vah": 3771.71,
     "val": 3740.94,
@@ -176,11 +176,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3773.12,
-    "ema50": 3932.93,
-    "ema200": 4182.57,
-    "rsi14": 48.0,
-    "macd_hist": 29.507,
+    "ema20": 3773.29,
+    "ema50": 3933.0,
+    "ema200": 4182.59,
+    "rsi14": 48.1,
+    "macd_hist": 29.622,
     "macd_bullish": true,
     "adx14": 31.1,
     "atr14": 109.79,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BULLISH",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 20.22
+      "utc_hour": 20.32
     },
-    "tech_score": -0.16
+    "tech_score": -0.26
   },
   "news_blackout": {
     "blocked": false,
