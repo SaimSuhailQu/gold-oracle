@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-08T15:03:58.800691+00:00",
-  "timestamp_epoch": 1796742238,
+  "timestamp": "2026-12-08T15:09:05.547076+00:00",
+  "timestamp_epoch": 1796742545,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5463,
-  "p_down": 0.4537,
+  "p_up": 0.5354,
+  "p_down": 0.4646,
   "signal": "LONG",
   "raw_signal": "LONG",
   "size_tier": "FULL",
   "size_mult": 1.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0926,
-  "gold_price": 3808.8,
-  "composite": -0.3684,
+  "confidence": 0.0708,
+  "gold_price": 3811.6,
+  "composite": -0.3875,
   "calibration": {
     "a": 0.2029,
     "b": 0.5636
   },
   "factor_zscores": {
-    "real_rates": -1.3717,
-    "nom_yield": -0.3469,
-    "dollar": -1.8367,
+    "real_rates": -1.3869,
+    "nom_yield": -0.3801,
+    "dollar": -1.8369,
     "fed_stance": -1.7099,
-    "fear": 0.4143,
-    "risk_app": 1.3765,
-    "btc_comp": 2.9384,
-    "etf_flow": -1.1198,
-    "momentum": -1.0364,
-    "curve": -0.3799,
-    "duration": -0.3204,
+    "fear": 0.3597,
+    "risk_app": 1.3609,
+    "btc_comp": 2.9159,
+    "etf_flow": -1.1202,
+    "momentum": -1.0307,
+    "curve": -0.3484,
+    "duration": -0.3513,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,13 +38,13 @@
     "size_mult": 1.0,
     "final_audited_signal": "LONG",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5463,
+    "directional_probability": 0.5354,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.601,
+    "mcda_score": 0.605,
     "mcda_criteria_scores": {
       "macro_alignment": 0.3333333333333333,
-      "ml_consensus": 0.963,
+      "ml_consensus": 0.985,
       "news_sentiment_alignment": 1.5,
       "technical_trend": 0.1,
       "auction_location": 0.4
@@ -57,9 +57,9 @@
     "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5463,
-    "p_linear_logistic": 0.5116,
-    "p_boosted_ml": 0.5482,
+    "p_ensemble_up": 0.5354,
+    "p_linear_logistic": 0.5094,
+    "p_boosted_ml": 0.5248,
     "nlp_sentiment_score": 0.1963
   },
   "ai_sentiment": {
@@ -129,24 +129,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3965.79,
-  "ma200": 4370.21,
-  "atr14": 67.83,
-  "sl_dollars": 135.66,
-  "tp_dollars": 237.4,
+  "ma50": 3965.85,
+  "ma200": 4370.23,
+  "atr14": 68.03,
+  "sl_dollars": 136.06,
+  "tp_dollars": 238.1,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0735,
-    "nom_yield": -0.0612,
+    "real_rates": -0.0743,
+    "nom_yield": -0.0671,
     "dollar": -0.2195,
-    "fed_stance": -0.2726,
-    "fear": 0.0328,
-    "risk_app": 0.1538,
-    "btc_comp": 0.1546,
+    "fed_stance": -0.2725,
+    "fear": 0.0285,
+    "risk_app": 0.152,
+    "btc_comp": 0.1534,
     "etf_flow": -0.0281,
-    "momentum": -0.0164,
+    "momentum": -0.0163,
     "curve": -0.0,
-    "duration": -0.0553,
+    "duration": -0.0606,
     "cb_regime": 0.0171
   },
   "model_weights": {
@@ -165,8 +165,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3758.58,
-    "vwap_zscore": 1.26,
+    "vwap": 3758.68,
+    "vwap_zscore": 0.44,
     "poc": 3758.77,
     "vah": 3771.71,
     "val": 3746.53,
@@ -174,11 +174,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3775.18,
-    "ema50": 3933.78,
-    "ema200": 4182.78,
-    "rsi14": 49.5,
-    "macd_hist": 30.892,
+    "ema20": 3775.45,
+    "ema50": 3933.89,
+    "ema200": 4182.81,
+    "rsi14": 49.7,
+    "macd_hist": 31.071,
     "macd_bullish": true,
     "adx14": 31.1,
     "atr14": 109.79,
@@ -203,13 +203,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BULLISH",
+    "candle_pattern": null,
     "session": {
       "session": "NEW_YORK",
       "trade_ok": true,
-      "utc_hour": 15.05
+      "utc_hour": 15.15
     },
-    "tech_score": 0.647
+    "tech_score": 0.548
   },
   "news_blackout": {
     "blocked": false,
