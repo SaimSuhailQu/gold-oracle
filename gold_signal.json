@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T00:43:53.017682+00:00",
-  "timestamp_epoch": 1796690633,
+  "timestamp": "2026-12-08T00:48:34.184467+00:00",
+  "timestamp_epoch": 1796690914,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4709,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0582,
-  "gold_price": 3800.8,
+  "gold_price": 3796.7,
   "composite": -0.7495,
   "calibration": {
     "a": 0.2041,
@@ -53,8 +53,7 @@
       "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.544) against a SHORT."
+      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -167,8 +166,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3740.9,
-    "vwap_zscore": 0.29,
+    "vwap": 3740.94,
+    "vwap_zscore": 0.15,
     "poc": 3758.66,
     "vah": 3759.17,
     "val": 3723.68,
@@ -176,11 +175,11 @@
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3773.17,
-    "ema50": 3939.5,
-    "ema200": 4186.7,
-    "rsi14": 48.9,
-    "macd_hist": 27.166,
+    "ema20": 3772.78,
+    "ema50": 3939.34,
+    "ema200": 4186.66,
+    "rsi14": 48.6,
+    "macd_hist": 26.904,
     "macd_bullish": true,
     "adx14": 32.9,
     "atr14": 112.03,
@@ -188,11 +187,11 @@
     "resistance": 3731.3,
     "support": 3594.8,
     "mtf_trends": {
-      "M5": 1
+      "M5": -1
     },
-    "mtf_score": 1.0,
-    "mtf_aligned_bull": true,
-    "mtf_aligned_bear": false,
+    "mtf_score": -1.0,
+    "mtf_aligned_bull": false,
+    "mtf_aligned_bear": true,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -209,9 +208,9 @@
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 0.72
+      "utc_hour": 0.8
     },
-    "tech_score": 0.544
+    "tech_score": -0.257
   },
   "news_blackout": {
     "blocked": false,
