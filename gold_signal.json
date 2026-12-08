@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-08T17:04:10.078256+00:00",
-  "timestamp_epoch": 1796749450,
+  "timestamp": "2026-12-08T17:08:53.007742+00:00",
+  "timestamp_epoch": 1796749733,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5403,
-  "p_down": 0.4597,
+  "p_up": 0.5401,
+  "p_down": 0.4599,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0806,
-  "gold_price": 3795.1,
-  "composite": -0.3187,
+  "confidence": 0.0802,
+  "gold_price": 3793.8,
+  "composite": -0.3248,
   "calibration": {
     "a": 0.2028,
     "b": 0.5635
   },
   "factor_zscores": {
-    "real_rates": -1.3531,
-    "nom_yield": -0.2641,
+    "real_rates": -1.3484,
+    "nom_yield": -0.2752,
     "dollar": -1.7283,
     "fed_stance": -1.6373,
-    "fear": 0.5959,
-    "risk_app": 1.3836,
-    "btc_comp": 2.9971,
-    "etf_flow": -1.1258,
-    "momentum": -1.0641,
-    "curve": -0.4167,
+    "fear": 0.5369,
+    "risk_app": 1.3875,
+    "btc_comp": 2.9949,
+    "etf_flow": -1.126,
+    "momentum": -1.0668,
+    "curve": -0.4062,
     "duration": -0.3669,
     "cb_regime": 0.5
   },
@@ -38,16 +38,16 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5403,
+    "directional_probability": 0.5401,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.607,
+    "mcda_score": 0.647,
     "mcda_criteria_scores": {
       "macro_alignment": 0.3333333333333333,
       "ml_consensus": 0.993,
       "news_sentiment_alignment": 1.5,
       "technical_trend": 0.1,
-      "auction_location": 0.4
+      "auction_location": 0.6
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
@@ -59,8 +59,8 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5403,
-    "p_linear_logistic": 0.5178,
+    "p_ensemble_up": 0.5401,
+    "p_linear_logistic": 0.5175,
     "p_boosted_ml": 0.5248,
     "nlp_sentiment_score": 0.1963
   },
@@ -131,20 +131,20 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3965.52,
-  "ma200": 4370.15,
-  "atr14": 66.85,
-  "sl_dollars": 133.7,
-  "tp_dollars": 233.98,
+  "ma50": 3965.49,
+  "ma200": 4370.14,
+  "atr14": 66.76,
+  "sl_dollars": 133.51,
+  "tp_dollars": 233.65,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0725,
-    "nom_yield": -0.0466,
+    "real_rates": -0.0722,
+    "nom_yield": -0.0486,
     "dollar": -0.2065,
     "fed_stance": -0.261,
-    "fear": 0.0471,
-    "risk_app": 0.1546,
-    "btc_comp": 0.1576,
+    "fear": 0.0424,
+    "risk_app": 0.155,
+    "btc_comp": 0.1575,
     "etf_flow": -0.0283,
     "momentum": -0.0169,
     "curve": -0.0,
@@ -156,7 +156,7 @@
     "nom_yield": 0.1765,
     "dollar": 0.1195,
     "fed_stance": 0.1594,
-    "fear": 0.079,
+    "fear": 0.0791,
     "risk_app": 0.1117,
     "btc_comp": 0.0526,
     "etf_flow": 0.0251,
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3758.5,
-    "vwap_zscore": -1.36,
+    "vwap": 3758.56,
+    "vwap_zscore": -1.61,
     "poc": 3758.77,
     "vah": 3771.71,
     "val": 3746.53,
@@ -176,11 +176,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3773.88,
-    "ema50": 3933.24,
-    "ema200": 4182.65,
-    "rsi14": 48.6,
-    "macd_hist": 30.018,
+    "ema20": 3773.75,
+    "ema50": 3933.19,
+    "ema200": 4182.64,
+    "rsi14": 48.5,
+    "macd_hist": 29.935,
     "macd_bullish": true,
     "adx14": 31.1,
     "atr14": 109.79,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BULLISH",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 17.07
+      "utc_hour": 17.13
     },
-    "tech_score": -0.257
+    "tech_score": -0.158
   },
   "news_blackout": {
     "blocked": false,
