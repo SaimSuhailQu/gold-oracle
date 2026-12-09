@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-09T19:58:44.962889+00:00",
-  "timestamp_epoch": 1796846324,
+  "timestamp": "2026-12-09T20:03:58.533031+00:00",
+  "timestamp_epoch": 1796846638,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5373,
-  "p_down": 0.4627,
+  "p_up": 0.5332,
+  "p_down": 0.4668,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0746,
-  "gold_price": 3788.4,
-  "composite": 0.1399,
+  "confidence": 0.0664,
+  "gold_price": 3799.8,
+  "composite": 0.1605,
   "calibration": {
     "a": 0.2021,
-    "b": 0.5623
+    "b": 0.5622
   },
   "factor_zscores": {
-    "real_rates": -0.3224,
-    "nom_yield": 0.5929,
-    "dollar": -1.287,
+    "real_rates": -0.2896,
+    "nom_yield": 0.637,
+    "dollar": -1.2652,
     "fed_stance": -0.8755,
-    "fear": 0.5446,
-    "risk_app": 1.3094,
-    "btc_comp": 2.3384,
-    "etf_flow": -1.1337,
-    "momentum": -1.0355,
-    "curve": -0.6018,
-    "duration": 0.3901,
+    "fear": 0.5718,
+    "risk_app": 1.3172,
+    "btc_comp": 2.3425,
+    "etf_flow": -1.135,
+    "momentum": -1.0123,
+    "curve": -0.6439,
+    "duration": 0.4184,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,14 +38,14 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5373,
+    "directional_probability": 0.5332,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.577,
+    "mcda_score": 0.568,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
-      "ml_consensus": 0.969,
-      "news_sentiment_alignment": 1.0556,
+      "ml_consensus": 0.967,
+      "news_sentiment_alignment": 1.0,
       "technical_trend": 0.1,
       "auction_location": 0.4
     },
@@ -58,26 +58,26 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5373,
-    "p_linear_logistic": 0.5786,
+    "p_ensemble_up": 0.5332,
+    "p_linear_logistic": 0.5808,
     "p_boosted_ml": 0.5479,
-    "nlp_sentiment_score": -0.2863
+    "nlp_sentiment_score": -0.341
   },
   "ai_sentiment": {
-    "sentiment_score": 0.5556,
-    "bullish_indicators": 7,
-    "bearish_indicators": 2,
+    "sentiment_score": 0.5,
+    "bullish_indicators": 9,
+    "bearish_indicators": 3,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.556,
+      "news": 0.5,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.278
+      "blended": 0.25
     },
     "narrative_zscore": {
-      "z": -0.859,
-      "mean": 0.3995,
-      "std": 0.1418,
+      "z": -1.023,
+      "mean": 0.3972,
+      "std": 0.144,
       "n": 12
     }
   },
@@ -130,24 +130,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3957.73,
-  "ma200": 4363.22,
-  "atr14": 58.88,
-  "sl_dollars": 117.76,
-  "tp_dollars": 206.08,
+  "ma50": 3957.96,
+  "ma200": 4363.27,
+  "atr14": 58.45,
+  "sl_dollars": 116.9,
+  "tp_dollars": 204.58,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0173,
-    "nom_yield": 0.1046,
-    "dollar": -0.1546,
+    "real_rates": -0.0156,
+    "nom_yield": 0.1123,
+    "dollar": -0.152,
     "fed_stance": -0.1399,
-    "fear": 0.043,
-    "risk_app": 0.1457,
-    "btc_comp": 0.1204,
-    "etf_flow": -0.0291,
-    "momentum": -0.0169,
+    "fear": 0.0452,
+    "risk_app": 0.1466,
+    "btc_comp": 0.1207,
+    "etf_flow": -0.0292,
+    "momentum": -0.0165,
     "curve": -0.0,
-    "duration": 0.0673,
+    "duration": 0.0722,
     "cb_regime": 0.0168
   },
   "model_weights": {
@@ -166,23 +166,23 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3760.64,
-    "vwap_zscore": 0.28,
+    "vwap": 3760.68,
+    "vwap_zscore": 1.37,
     "poc": 3776.96,
     "vah": 3781.39,
-    "val": 3738.94,
+    "val": 3749.55,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3775.43,
-    "ema50": 3927.63,
-    "ema200": 4178.75,
-    "rsi14": 48.1,
-    "macd_hist": 31.432,
+    "ema20": 3776.52,
+    "ema50": 3928.08,
+    "ema200": 4178.86,
+    "rsi14": 48.9,
+    "macd_hist": 32.159,
     "macd_bullish": true,
     "adx14": 30.1,
-    "atr14": 109.3,
+    "atr14": 109.35,
     "trend_strong": true,
     "resistance": 3847.8,
     "support": 3594.8,
@@ -204,13 +204,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "BULLISH_ENGULFING",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 19.97
+      "utc_hour": 20.05
     },
-    "tech_score": -0.16
+    "tech_score": -0.256
   },
   "news_blackout": {
     "blocked": false,
