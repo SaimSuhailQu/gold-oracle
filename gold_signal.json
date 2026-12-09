@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-09T17:58:53.764015+00:00",
-  "timestamp_epoch": 1796839133,
+  "timestamp": "2026-12-09T18:03:59.727352+00:00",
+  "timestamp_epoch": 1796839439,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5311,
-  "p_down": 0.4689,
+  "p_up": 0.5309,
+  "p_down": 0.4691,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0622,
-  "gold_price": 3810.2,
-  "composite": 0.0672,
+  "confidence": 0.0618,
+  "gold_price": 3810.9,
+  "composite": 0.0644,
   "calibration": {
     "a": 0.2021,
-    "b": 0.5624
+    "b": 0.5625
   },
   "factor_zscores": {
-    "real_rates": -0.3645,
+    "real_rates": -0.3693,
     "nom_yield": 0.5158,
-    "dollar": -1.3278,
+    "dollar": -1.3306,
     "fed_stance": -0.9213,
-    "fear": 0.3901,
-    "risk_app": 1.2493,
-    "btc_comp": 2.2159,
-    "etf_flow": -1.1108,
-    "momentum": -0.9912,
+    "fear": 0.381,
+    "risk_app": 1.2451,
+    "btc_comp": 2.2132,
+    "etf_flow": -1.1109,
+    "momentum": -0.9898,
     "curve": -0.5543,
-    "duration": 0.269,
+    "duration": 0.2639,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,7 +38,7 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5311,
+    "directional_probability": 0.5309,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.579,
@@ -53,14 +53,13 @@
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
-      "CRITIC WARNING: technical stack is bearish (tech_score=-0.352) against a LONG \u2014 MTF=-1.0, RSI=49.7, structure=UNKNOWN."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5311,
-    "p_linear_logistic": 0.5681,
+    "p_ensemble_up": 0.5309,
+    "p_linear_logistic": 0.5678,
     "p_boosted_ml": 0.5479,
     "nlp_sentiment_score": -0.2863
   },
@@ -131,24 +130,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3958.17,
+  "ma50": 3958.18,
   "ma200": 4363.33,
-  "atr14": 59.19,
-  "sl_dollars": 118.39,
-  "tp_dollars": 207.17,
+  "atr14": 59.24,
+  "sl_dollars": 118.49,
+  "tp_dollars": 207.35,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": -0.0196,
+    "real_rates": -0.0199,
     "nom_yield": 0.091,
-    "dollar": -0.1595,
+    "dollar": -0.1599,
     "fed_stance": -0.1472,
-    "fear": 0.0308,
-    "risk_app": 0.139,
-    "btc_comp": 0.1142,
+    "fear": 0.0301,
+    "risk_app": 0.1385,
+    "btc_comp": 0.1141,
     "etf_flow": -0.0285,
     "momentum": -0.0162,
     "curve": -0.0,
-    "duration": 0.0464,
+    "duration": 0.0455,
     "cb_regime": 0.0168
   },
   "model_weights": {
@@ -167,8 +166,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3760.86,
-    "vwap_zscore": 0.02,
+    "vwap": 3760.94,
+    "vwap_zscore": 0.01,
     "poc": 3777.16,
     "vah": 3781.32,
     "val": 3733.72,
@@ -176,11 +175,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3777.51,
-    "ema50": 3928.49,
-    "ema200": 4178.96,
+    "ema20": 3777.58,
+    "ema50": 3928.52,
+    "ema200": 4178.97,
     "rsi14": 49.7,
-    "macd_hist": 32.823,
+    "macd_hist": 32.868,
     "macd_bullish": true,
     "adx14": 29.9,
     "atr14": 107.87,
@@ -205,13 +204,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BEARISH",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 17.97
+      "utc_hour": 18.05
     },
-    "tech_score": -0.352
+    "tech_score": -0.252
   },
   "news_blackout": {
     "blocked": false,
