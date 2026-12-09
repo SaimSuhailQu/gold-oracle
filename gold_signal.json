@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T21:48:45.201018+00:00",
-  "timestamp_epoch": 1796852925,
+  "timestamp": "2026-12-09T21:53:55.606985+00:00",
+  "timestamp_epoch": 1796853235,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5028,
@@ -12,8 +12,8 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0056,
-  "gold_price": 3861.4,
-  "composite": 0.0963,
+  "gold_price": 3861.6,
+  "composite": 0.0966,
   "calibration": {
     "a": 0.2021,
     "b": 0.5624
@@ -25,9 +25,9 @@
     "fed_stance": -0.8571,
     "fear": 0.2173,
     "risk_app": 1.172,
-    "btc_comp": 2.3248,
+    "btc_comp": 2.3296,
     "etf_flow": -1.1556,
-    "momentum": -0.8883,
+    "momentum": -0.8879,
     "curve": -0.6544,
     "duration": 0.2922,
     "cb_regime": 0.5
@@ -60,7 +60,7 @@
   },
   "ensemble_ml": {
     "p_ensemble_up": 0.5028,
-    "p_linear_logistic": 0.5748,
+    "p_linear_logistic": 0.5749,
     "p_boosted_ml": 0.5479,
     "nlp_sentiment_score": -0.6093
   },
@@ -133,9 +133,9 @@
   },
   "ma50": 3959.19,
   "ma200": 4363.58,
-  "atr14": 62.85,
-  "sl_dollars": 125.7,
-  "tp_dollars": 219.97,
+  "atr14": 62.86,
+  "sl_dollars": 125.73,
+  "tp_dollars": 220.03,
   "exposure_mult": 1.0,
   "factors": {
     "real_rates": -0.0214,
@@ -144,7 +144,7 @@
     "fed_stance": -0.1369,
     "fear": 0.0172,
     "risk_app": 0.1305,
-    "btc_comp": 0.1197,
+    "btc_comp": 0.12,
     "etf_flow": -0.0297,
     "momentum": -0.0145,
     "curve": -0.0,
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3766.48,
-    "vwap_zscore": 2.4,
+    "vwap": 3766.71,
+    "vwap_zscore": 2.1,
     "poc": 3775.99,
     "vah": 3782.22,
     "val": 3749.84,
@@ -176,11 +176,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3782.39,
+    "ema20": 3782.41,
     "ema50": 3930.5,
     "ema200": 4179.47,
     "rsi14": 53.1,
-    "macd_hist": 36.091,
+    "macd_hist": 36.103,
     "macd_bullish": true,
     "adx14": 29.1,
     "atr14": 112.2,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BEARISH",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 21.8
+      "utc_hour": 21.88
     },
-    "tech_score": 0.466
+    "tech_score": 0.566
   },
   "news_blackout": {
     "blocked": false,
