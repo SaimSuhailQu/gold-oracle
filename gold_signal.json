@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T02:33:58.130208+00:00",
-  "timestamp_epoch": 1796783638,
+  "timestamp": "2026-12-09T02:38:55.762383+00:00",
+  "timestamp_epoch": 1796783935,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5313,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0626,
-  "gold_price": 3772.9,
+  "gold_price": 3771.8,
   "composite": -0.5232,
   "calibration": {
     "a": 0.2035,
@@ -41,19 +41,20 @@
     "directional_probability": 0.5313,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.586,
+    "mcda_score": 0.626,
     "mcda_criteria_scores": {
       "macro_alignment": 0.25,
       "ml_consensus": 0.991,
       "news_sentiment_alignment": 1.5,
       "technical_trend": 0.1,
-      "auction_location": 0.4
+      "auction_location": 0.6
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
+      "CRITIC WARNING: technical stack is bearish (tech_score=-0.365) against a LONG \u2014 MTF=-1.0, RSI=47.0, structure=UNKNOWN."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -166,23 +167,23 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3740.89,
-    "vwap_zscore": -1.34,
-    "poc": 3746.48,
-    "vah": 3771.71,
-    "val": 3728.76,
+    "vwap": 3739.69,
+    "vwap_zscore": -1.94,
+    "poc": 3746.34,
+    "vah": 3746.83,
+    "val": 3728.95,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3771.76,
-    "ema50": 3932.37,
-    "ema200": 4182.43,
-    "rsi14": 47.1,
-    "macd_hist": 28.601,
+    "ema20": 3771.66,
+    "ema50": 3932.33,
+    "ema200": 4182.42,
+    "rsi14": 47.0,
+    "macd_hist": 28.531,
     "macd_bullish": true,
     "adx14": 31.2,
-    "atr14": 108.92,
+    "atr14": 108.99,
     "trend_strong": true,
     "resistance": 3731.3,
     "support": 3594.8,
@@ -204,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 2.55
+      "utc_hour": 2.63
     },
-    "tech_score": -0.265
+    "tech_score": -0.365
   },
   "news_blackout": {
     "blocked": false,
