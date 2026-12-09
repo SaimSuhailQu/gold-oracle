@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-09T10:03:35.493305+00:00",
-  "timestamp_epoch": 1796810615,
+  "timestamp": "2026-12-09T10:09:01.177136+00:00",
+  "timestamp_epoch": 1796810941,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5322,
   "p_down": 0.4678,
-  "signal": "LONG",
+  "signal": "FLAT",
   "raw_signal": "LONG",
-  "size_tier": "FULL",
-  "size_mult": 1.0,
+  "size_tier": "FLAT",
+  "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0644,
-  "gold_price": 3806.0,
+  "gold_price": 3805.2,
   "composite": -0.4253,
   "calibration": {
     "a": 0.2029,
@@ -33,10 +33,10 @@
     "cb_regime": 0.5
   },
   "decision_critic": {
-    "is_cleared_to_trade": true,
-    "size_tier": "FULL",
-    "size_mult": 1.0,
-    "final_audited_signal": "LONG",
+    "is_cleared_to_trade": false,
+    "size_tier": "FLAT",
+    "size_mult": 0.0,
+    "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
     "directional_probability": 0.5322,
     "min_required_probability": 0.53,
@@ -49,12 +49,14 @@
       "technical_trend": 0.1,
       "auction_location": 0.4
     },
-    "fatal_flaws": [],
+    "fatal_flaws": [
+      "FATAL MICROSTRUCTURE FLAW: Price is overextended at +2.0 standard deviations above VWAP; high risk of mean reversion."
+    ],
     "self_criticisms": [
       "CRITIC WARNING: US Dollar index (DXY/UUP) is in an upward impulse, creating currency drag.",
       "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
     ],
-    "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
+    "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
     "p_ensemble_up": 0.5322,
@@ -165,20 +167,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3740.03,
-    "vwap_zscore": 1.71,
-    "poc": 3735.47,
-    "vah": 3759.42,
-    "val": 3729.36,
+    "vwap": 3740.2,
+    "vwap_zscore": 2.17,
+    "poc": 3739.81,
+    "vah": 3759.29,
+    "val": 3726.32,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3777.11,
-    "ema50": 3928.32,
-    "ema200": 4178.92,
-    "rsi14": 49.4,
-    "macd_hist": 32.555,
+    "ema20": 3777.03,
+    "ema50": 3928.29,
+    "ema200": 4178.91,
+    "rsi14": 49.3,
+    "macd_hist": 32.504,
     "macd_bullish": true,
     "adx14": 29.9,
     "atr14": 105.6,
@@ -207,9 +209,9 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 10.05
+      "utc_hour": 10.15
     },
-    "tech_score": 0.547
+    "tech_score": 0.546
   },
   "news_blackout": {
     "blocked": false,
