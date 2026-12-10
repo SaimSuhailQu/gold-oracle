@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-10T10:53:57.622111+00:00",
-  "timestamp_epoch": 1796900037,
+  "timestamp": "2026-12-10T10:59:04.115767+00:00",
+  "timestamp_epoch": 1796900344,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4927,
-  "p_down": 0.5073,
+  "p_up": 0.4803,
+  "p_down": 0.5197,
   "signal": "SHORT",
   "raw_signal": "FLAT",
   "size_tier": "QUARTER",
   "size_mult": 0.25,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0146,
-  "gold_price": 3796.3,
+  "confidence": 0.0394,
+  "gold_price": 3794.9,
   "composite": 0.1564,
   "calibration": {
     "a": 0.202,
@@ -38,14 +38,14 @@
     "size_mult": 0.25,
     "final_audited_signal": "SHORT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5073,
+    "directional_probability": 0.5197,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.727,
+    "mcda_score": 0.768,
     "mcda_criteria_scores": {
       "macro_alignment": 0.41666666666666663,
       "ml_consensus": 0.978,
-      "news_sentiment_alignment": 0.4474,
+      "news_sentiment_alignment": 0.7222,
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
@@ -56,26 +56,26 @@
     "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4927,
+    "p_ensemble_up": 0.4803,
     "p_linear_logistic": 0.5695,
     "p_boosted_ml": 0.5476,
-    "nlp_sentiment_score": -0.6777
+    "nlp_sentiment_score": -0.8017
   },
   "ai_sentiment": {
-    "sentiment_score": 0.0526,
-    "bullish_indicators": 10,
-    "bearish_indicators": 9,
+    "sentiment_score": -0.2222,
+    "bullish_indicators": 7,
+    "bearish_indicators": 11,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.053,
+      "news": -0.222,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.026
+      "blended": -0.111
     },
     "narrative_zscore": {
-      "z": -2.033,
-      "mean": 0.3786,
-      "std": 0.1733,
+      "z": -2.405,
+      "mean": 0.3671,
+      "std": 0.1989,
       "n": 12
     }
   },
@@ -164,8 +164,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3764.98,
-    "vwap_zscore": -0.56,
+    "vwap": 3764.81,
+    "vwap_zscore": -0.43,
     "poc": 3752.55,
     "vah": 3804.71,
     "val": 3739.31,
@@ -173,14 +173,14 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3778.58,
-    "ema50": 3922.99,
-    "ema200": 4175.07,
-    "rsi14": 48.6,
-    "macd_hist": 32.426,
+    "ema20": 3778.44,
+    "ema50": 3922.93,
+    "ema200": 4175.06,
+    "rsi14": 48.5,
+    "macd_hist": 32.337,
     "macd_bullish": true,
     "adx14": 27.2,
-    "atr14": 110.62,
+    "atr14": 110.65,
     "trend_strong": true,
     "resistance": 3731.3,
     "support": 3594.8,
@@ -206,9 +206,9 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 10.88
+      "utc_hour": 10.98
     },
-    "tech_score": -0.157
+    "tech_score": -0.158
   },
   "news_blackout": {
     "blocked": false,
