@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-10T00:34:08.747440+00:00",
-  "timestamp_epoch": 1796862848,
+  "timestamp": "2026-12-10T00:38:43.678286+00:00",
+  "timestamp_epoch": 1796863123,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4392,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.1216,
-  "gold_price": 3838.2,
+  "gold_price": 3840.0,
   "composite": -0.4253,
   "calibration": {
     "a": 0.2029,
@@ -54,7 +54,7 @@
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.558) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.658) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3774.87,
-    "vwap_zscore": 0.66,
+    "vwap": 3774.97,
+    "vwap_zscore": 0.91,
     "poc": 3775.99,
     "vah": 3812.1,
     "val": 3752.33,
@@ -176,11 +176,11 @@
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3780.18,
-    "ema50": 3929.59,
-    "ema200": 4179.24,
-    "rsi14": 51.6,
-    "macd_hist": 34.61,
+    "ema20": 3780.35,
+    "ema50": 3929.66,
+    "ema200": 4179.26,
+    "rsi14": 51.7,
+    "macd_hist": 34.725,
     "macd_bullish": true,
     "adx14": 29.2,
     "atr14": 107.12,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BULLISH",
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 0.57
+      "utc_hour": 0.63
     },
-    "tech_score": 0.558
+    "tech_score": 0.658
   },
   "news_blackout": {
     "blocked": false,
