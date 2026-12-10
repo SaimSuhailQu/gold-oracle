@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-10T23:04:05.577669+00:00",
-  "timestamp_epoch": 1796943845,
+  "timestamp": "2026-12-10T23:08:37.034343+00:00",
+  "timestamp_epoch": 1796944117,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5257,
@@ -13,7 +13,7 @@
   "short_t": 0.48,
   "confidence": 0.0514,
   "gold_price": 3705.4,
-  "composite": 0.4686,
+  "composite": 0.4676,
   "calibration": {
     "a": 0.2011,
     "b": 0.5605
@@ -25,7 +25,7 @@
     "fed_stance": -0.823,
     "fear": 1.9009,
     "risk_app": 2.3296,
-    "btc_comp": 2.7274,
+    "btc_comp": 2.7075,
     "etf_flow": -1.1709,
     "momentum": -1.2944,
     "curve": -0.6858,
@@ -41,13 +41,13 @@
     "directional_probability": 0.5257,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.673,
+    "mcda_score": 0.633,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5833333333333334,
       "ml_consensus": 0.948,
       "news_sentiment_alignment": 0.7857000000000001,
       "technical_trend": 0.1,
-      "auction_location": 1.0
+      "auction_location": 0.8
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
@@ -59,7 +59,7 @@
   },
   "ensemble_ml": {
     "p_ensemble_up": 0.5257,
-    "p_linear_logistic": 0.5999,
+    "p_linear_logistic": 0.5998,
     "p_boosted_ml": 0.5475,
     "nlp_sentiment_score": -0.5257
   },
@@ -143,7 +143,7 @@
     "fed_stance": -0.1324,
     "fear": 0.1495,
     "risk_app": 0.2582,
-    "btc_comp": 0.1375,
+    "btc_comp": 0.1366,
     "etf_flow": -0.0309,
     "momentum": -0.022,
     "curve": -0.0,
@@ -166,8 +166,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3722.98,
-    "vwap_zscore": -1.52,
+    "vwap": 3722.86,
+    "vwap_zscore": -1.41,
     "poc": 3787.46,
     "vah": 3788.68,
     "val": 3666.0,
@@ -208,7 +208,7 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 23.07
+      "utc_hour": 23.13
     },
     "tech_score": -0.287
   },
