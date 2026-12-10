@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-10T18:43:54.783824+00:00",
-  "timestamp_epoch": 1796928234,
+  "timestamp": "2026-12-10T18:49:07.003356+00:00",
+  "timestamp_epoch": 1796928547,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5092,
-  "p_down": 0.4908,
+  "p_up": 0.5089,
+  "p_down": 0.4911,
   "signal": "FLAT",
   "raw_signal": "FLAT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0184,
-  "gold_price": 3743.6,
-  "composite": 0.4834,
+  "confidence": 0.0178,
+  "gold_price": 3739.2,
+  "composite": 0.4836,
   "calibration": {
     "a": 0.2011,
     "b": 0.5605
   },
   "factor_zscores": {
     "real_rates": 0.5276,
-    "nom_yield": 0.8703,
-    "dollar": -1.3941,
+    "nom_yield": 0.8593,
+    "dollar": -1.3812,
     "fed_stance": -0.823,
-    "fear": 1.8497,
-    "risk_app": 2.2395,
-    "btc_comp": 2.6496,
-    "etf_flow": -1.1555,
-    "momentum": -1.2156,
-    "curve": -0.7703,
-    "duration": 0.6432,
+    "fear": 1.9009,
+    "risk_app": 2.2423,
+    "btc_comp": 2.6586,
+    "etf_flow": -1.156,
+    "momentum": -1.2246,
+    "curve": -0.7597,
+    "duration": 0.6202,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,13 +38,13 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5092,
+    "directional_probability": 0.5089,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.63,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5833333333333334,
-      "ml_consensus": 0.945,
+      "ml_consensus": 0.946,
       "news_sentiment_alignment": 0.5,
       "technical_trend": 0.1,
       "auction_location": 1.0
@@ -53,14 +53,13 @@
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
-      "CRITIC WARNING: technical stack is bearish (tech_score=-0.375) against a LONG \u2014 MTF=-1.0, RSI=45.0, structure=UNKNOWN."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5092,
-    "p_linear_logistic": 0.6023,
+    "p_ensemble_up": 0.5089,
+    "p_linear_logistic": 0.6018,
     "p_boosted_ml": 0.5475,
     "nlp_sentiment_score": -0.7053
   },
@@ -131,24 +130,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3949.14,
-  "ma200": 4355.87,
-  "atr14": 58.72,
-  "sl_dollars": 117.44,
-  "tp_dollars": 205.53,
+  "ma50": 3949.05,
+  "ma200": 4355.85,
+  "atr14": 59.04,
+  "sl_dollars": 118.07,
+  "tp_dollars": 206.63,
   "exposure_mult": 1.0,
   "factors": {
     "real_rates": 0.0273,
-    "nom_yield": 0.1539,
-    "dollar": -0.1693,
+    "nom_yield": 0.1519,
+    "dollar": -0.1677,
     "fed_stance": -0.1324,
-    "fear": 0.1456,
-    "risk_app": 0.2483,
-    "btc_comp": 0.1337,
+    "fear": 0.1496,
+    "risk_app": 0.2486,
+    "btc_comp": 0.1342,
     "etf_flow": -0.0305,
-    "momentum": -0.0206,
+    "momentum": -0.0208,
     "curve": -0.0,
-    "duration": 0.111,
+    "duration": 0.1071,
     "cb_regime": 0.0165
   },
   "model_weights": {
@@ -162,13 +161,13 @@
     "etf_flow": 0.0264,
     "momentum": 0.017,
     "curve": 0.0,
-    "duration": 0.1726,
+    "duration": 0.1727,
     "cb_regime": 0.0331
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3744.3,
-    "vwap_zscore": -2.11,
+    "vwap": 3743.92,
+    "vwap_zscore": -1.85,
     "poc": 3787.79,
     "vah": 3788.68,
     "val": 3702.86,
@@ -176,14 +175,14 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3773.56,
-    "ema50": 3920.92,
-    "ema200": 4174.55,
-    "rsi14": 45.0,
-    "macd_hist": 29.063,
+    "ema20": 3773.14,
+    "ema50": 3920.75,
+    "ema200": 4174.5,
+    "rsi14": 44.7,
+    "macd_hist": 28.782,
     "macd_bullish": true,
     "adx14": 27.2,
-    "atr14": 113.45,
+    "atr14": 113.44,
     "trend_strong": true,
     "resistance": 3731.3,
     "support": 3594.8,
@@ -205,13 +204,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BEARISH",
+    "candle_pattern": "PIN_BAR_BULLISH",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 18.72
+      "utc_hour": 18.82
     },
-    "tech_score": -0.375
+    "tech_score": -0.176
   },
   "news_blackout": {
     "blocked": false,
