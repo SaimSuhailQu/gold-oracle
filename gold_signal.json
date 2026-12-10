@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-10T22:39:02.764754+00:00",
-  "timestamp_epoch": 1796942342,
+  "timestamp": "2026-12-10T22:43:40.725455+00:00",
+  "timestamp_epoch": 1796942620,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5255,
-  "p_down": 0.4745,
+  "p_up": 0.5294,
+  "p_down": 0.4706,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.051,
+  "confidence": 0.0588,
   "gold_price": 3705.4,
-  "composite": 0.4658,
+  "composite": 0.467,
   "calibration": {
     "a": 0.2011,
     "b": 0.5605
@@ -25,7 +25,7 @@
     "fed_stance": -0.823,
     "fear": 1.9009,
     "risk_app": 2.3296,
-    "btc_comp": 2.6713,
+    "btc_comp": 2.6954,
     "etf_flow": -1.1709,
     "momentum": -1.2944,
     "curve": -0.6858,
@@ -38,14 +38,14 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5255,
+    "directional_probability": 0.5294,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.673,
+    "mcda_score": 0.68,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5833333333333334,
       "ml_consensus": 0.948,
-      "news_sentiment_alignment": 0.7857000000000001,
+      "news_sentiment_alignment": 0.8332999999999999,
       "technical_trend": 0.1,
       "auction_location": 1.0
     },
@@ -53,31 +53,32 @@
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
+      "CRITIC WARNING: technical stack is bearish (tech_score=-0.387) against a LONG \u2014 MTF=-1.0, RSI=42.6, structure=UNKNOWN."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5255,
-    "p_linear_logistic": 0.5996,
+    "p_ensemble_up": 0.5294,
+    "p_linear_logistic": 0.5997,
     "p_boosted_ml": 0.5475,
-    "nlp_sentiment_score": -0.5257
+    "nlp_sentiment_score": -0.4883
   },
   "ai_sentiment": {
-    "sentiment_score": 0.2857,
-    "bullish_indicators": 9,
-    "bearish_indicators": 5,
+    "sentiment_score": 0.3333,
+    "bullish_indicators": 8,
+    "bearish_indicators": 4,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.286,
+      "news": 0.333,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.143
+      "blended": 0.167
     },
     "narrative_zscore": {
-      "z": -1.577,
-      "mean": 0.3883,
-      "std": 0.1557,
+      "z": -1.465,
+      "mean": 0.3903,
+      "std": 0.1527,
       "n": 12
     }
   },
@@ -143,7 +144,7 @@
     "fed_stance": -0.1324,
     "fear": 0.1495,
     "risk_app": 0.2581,
-    "btc_comp": 0.1348,
+    "btc_comp": 0.136,
     "etf_flow": -0.0309,
     "momentum": -0.022,
     "curve": -0.0,
@@ -157,7 +158,7 @@
     "fed_stance": 0.1609,
     "fear": 0.0787,
     "risk_app": 0.1108,
-    "btc_comp": 0.0505,
+    "btc_comp": 0.0504,
     "etf_flow": 0.0264,
     "momentum": 0.017,
     "curve": 0.0,
@@ -166,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3725.46,
-    "vwap_zscore": -1.68,
+    "vwap": 3725.21,
+    "vwap_zscore": -1.72,
     "poc": 3787.46,
     "vah": 3788.68,
     "val": 3668.45,
@@ -204,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BULLISH",
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 22.65
+      "utc_hour": 22.72
     },
-    "tech_score": -0.187
+    "tech_score": -0.387
   },
   "news_blackout": {
     "blocked": false,
