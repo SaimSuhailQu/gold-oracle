@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-11T05:33:57.572786+00:00",
-  "timestamp_epoch": 1796967237,
+  "timestamp": "2026-12-11T05:39:11.267277+00:00",
+  "timestamp_epoch": 1796967551,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4941,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0118,
-  "gold_price": 3673.4,
+  "gold_price": 3674.5,
   "composite": 0.1564,
   "calibration": {
     "a": 0.202,
@@ -41,13 +41,13 @@
     "directional_probability": 0.5059,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.643,
+    "mcda_score": 0.723,
     "mcda_criteria_scores": {
       "macro_alignment": 0.41666666666666663,
       "ml_consensus": 0.978,
       "news_sentiment_alignment": 0.42310000000000003,
       "technical_trend": 1.0,
-      "auction_location": 0.4
+      "auction_location": 0.8
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
@@ -166,20 +166,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3662.6,
-    "vwap_zscore": -0.89,
-    "poc": 3703.97,
+    "vwap": 3660.44,
+    "vwap_zscore": -0.81,
+    "poc": 3630.08,
     "vah": 3712.08,
     "val": 3625.57,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3764.21,
-    "ema50": 3911.3,
-    "ema200": 4169.58,
+    "ema20": 3764.31,
+    "ema50": 3911.34,
+    "ema200": 4169.59,
     "rsi14": 40.6,
-    "macd_hist": 21.894,
+    "macd_hist": 21.964,
     "macd_bullish": true,
     "adx14": 26.6,
     "atr14": 113.59,
@@ -208,7 +208,7 @@
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 5.55
+      "utc_hour": 5.65
     },
     "tech_score": -0.297
   },
