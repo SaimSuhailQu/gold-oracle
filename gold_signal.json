@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-11T05:08:41.838804+00:00",
-  "timestamp_epoch": 1796965721,
+  "timestamp": "2026-12-11T05:14:05.698842+00:00",
+  "timestamp_epoch": 1796966045,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4941,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0118,
-  "gold_price": 3745.8,
+  "gold_price": 3675.8,
   "composite": 0.1564,
   "calibration": {
     "a": 0.202,
@@ -41,13 +41,13 @@
     "directional_probability": 0.5059,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.723,
+    "mcda_score": 0.643,
     "mcda_criteria_scores": {
       "macro_alignment": 0.41666666666666663,
       "ml_consensus": 0.978,
       "news_sentiment_alignment": 0.42310000000000003,
       "technical_trend": 1.0,
-      "auction_location": 0.8
+      "auction_location": 0.4
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
@@ -166,25 +166,25 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3664.94,
-    "vwap_zscore": -1.04,
-    "poc": 3666.72,
-    "vah": 3713.35,
+    "vwap": 3664.32,
+    "vwap_zscore": -1.02,
+    "poc": 3703.97,
+    "vah": 3712.08,
     "val": 3625.57,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3773.77,
-    "ema50": 3921.01,
-    "ema200": 4174.57,
-    "rsi14": 45.1,
-    "macd_hist": 29.204,
+    "ema20": 3764.44,
+    "ema50": 3911.39,
+    "ema200": 4169.61,
+    "rsi14": 40.7,
+    "macd_hist": 22.047,
     "macd_bullish": true,
-    "adx14": 27.6,
-    "atr14": 115.92,
+    "adx14": 26.6,
+    "atr14": 113.59,
     "trend_strong": true,
-    "resistance": 3731.3,
+    "resistance": 3881.2,
     "support": 3594.8,
     "mtf_trends": {
       "M5": -1
@@ -208,9 +208,9 @@
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 5.13
+      "utc_hour": 5.23
     },
-    "tech_score": -0.274
+    "tech_score": -0.296
   },
   "news_blackout": {
     "blocked": false,
