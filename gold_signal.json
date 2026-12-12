@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-12T08:18:36.997577+00:00",
-  "timestamp_epoch": 1797063516,
+  "timestamp": "2026-12-12T08:23:53.166781+00:00",
+  "timestamp_epoch": 1797063833,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5498,
@@ -164,8 +164,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3704.38,
-    "vwap_zscore": 0.58,
+    "vwap": 3704.37,
+    "vwap_zscore": -0.94,
     "poc": 3703.68,
     "vah": 3708.38,
     "val": 3702.11,
@@ -185,11 +185,11 @@
     "resistance": 3881.2,
     "support": 3594.8,
     "mtf_trends": {
-      "M5": 1
+      "M5": -1
     },
-    "mtf_score": 1.0,
-    "mtf_aligned_bull": true,
-    "mtf_aligned_bear": false,
+    "mtf_score": -1.0,
+    "mtf_aligned_bull": false,
+    "mtf_aligned_bear": true,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -206,9 +206,9 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 8.3
+      "utc_hour": 8.38
     },
-    "tech_score": 0.525
+    "tech_score": -0.275
   },
   "news_blackout": {
     "blocked": false,
