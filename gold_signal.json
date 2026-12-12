@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-12T04:13:32.061935+00:00",
-  "timestamp_epoch": 1797048812,
+  "timestamp": "2026-12-12T04:18:55.255528+00:00",
+  "timestamp_epoch": 1797049135,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5336,
@@ -50,6 +50,7 @@
       "auction_location": 0.4
     },
     "fatal_flaws": [
+      "FATAL MICROSTRUCTURE FLAW: Price is overextended at +2.0 standard deviations above VWAP; high risk of mean reversion.",
       "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
@@ -166,11 +167,11 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3695.48,
-    "vwap_zscore": 1.96,
-    "poc": 3686.75,
-    "vah": 3704.45,
-    "val": 3686.47,
+    "vwap": 3695.53,
+    "vwap_zscore": 2.03,
+    "poc": 3686.38,
+    "vah": 3704.51,
+    "val": 3686.16,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
@@ -208,7 +209,7 @@
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 4.22
+      "utc_hour": 4.3
     },
     "tech_score": 0.528
   },
