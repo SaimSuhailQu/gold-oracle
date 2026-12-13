@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-13T00:23:45.209817+00:00",
-  "timestamp_epoch": 1797121425,
+  "timestamp": "2026-12-13T00:29:02.299440+00:00",
+  "timestamp_epoch": 1797121742,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5578,
@@ -53,7 +53,8 @@
       "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
+      "CRITIC WARNING: technical stack is bearish (tech_score=-0.375) against a LONG \u2014 MTF=-1.0, RSI=45.0, structure=UNKNOWN."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -166,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3706.03,
-    "vwap_zscore": -1.4,
+    "vwap": 3706.04,
+    "vwap_zscore": -1.06,
     "poc": 3707.85,
     "vah": 3709.08,
     "val": 3700.72,
@@ -204,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 0.38
+      "utc_hour": 0.48
     },
-    "tech_score": -0.275
+    "tech_score": -0.375
   },
   "news_blackout": {
     "blocked": false,
