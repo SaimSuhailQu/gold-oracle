@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-13T23:24:01.208821+00:00",
-  "timestamp_epoch": 1797204241,
+  "timestamp": "2026-12-13T23:28:53.415656+00:00",
+  "timestamp_epoch": 1797204533,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5535,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.107,
-  "gold_price": 3753.4,
+  "gold_price": 3752.9,
   "composite": 0.7034,
   "calibration": {
     "a": 0.2002,
@@ -50,6 +50,7 @@
       "auction_location": 0.4
     },
     "fatal_flaws": [
+      "FATAL MICROSTRUCTURE FLAW: Price is overextended at +2.0 standard deviations above VWAP; high risk of mean reversion.",
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
@@ -166,20 +167,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3704.82,
-    "vwap_zscore": 1.66,
-    "poc": 3705.6,
-    "vah": 3707.36,
-    "val": 3703.84,
+    "vwap": 3704.83,
+    "vwap_zscore": 3.24,
+    "poc": 3705.56,
+    "vah": 3707.24,
+    "val": 3701.31,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3769.24,
-    "ema50": 3907.75,
+    "ema20": 3769.19,
+    "ema50": 3907.74,
     "ema200": 4166.13,
     "rsi14": 45.8,
-    "macd_hist": 24.56,
+    "macd_hist": 24.528,
     "macd_bullish": true,
     "adx14": 25.7,
     "atr14": 107.59,
@@ -187,11 +188,11 @@
     "resistance": 3881.2,
     "support": 3594.8,
     "mtf_trends": {
-      "M5": -1
+      "M5": 1
     },
-    "mtf_score": -1.0,
-    "mtf_aligned_bull": false,
-    "mtf_aligned_bear": true,
+    "mtf_score": 1.0,
+    "mtf_aligned_bull": true,
+    "mtf_aligned_bear": false,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -208,9 +209,9 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 23.4
+      "utc_hour": 23.47
     },
-    "tech_score": -0.171
+    "tech_score": 0.629
   },
   "news_blackout": {
     "blocked": false,
