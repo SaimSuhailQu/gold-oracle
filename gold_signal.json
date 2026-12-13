@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-13T20:38:40.235559+00:00",
-  "timestamp_epoch": 1797194320,
+  "timestamp": "2026-12-13T20:43:51.347631+00:00",
+  "timestamp_epoch": 1797194631,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5535,
@@ -41,13 +41,13 @@
     "directional_probability": 0.5535,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.551,
+    "mcda_score": 0.591,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5833333333333334,
       "ml_consensus": 0.903,
       "news_sentiment_alignment": 0.8332999999999999,
       "technical_trend": 0.1,
-      "auction_location": 0.4
+      "auction_location": 0.6
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
@@ -167,11 +167,11 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3705.42,
-    "vwap_zscore": -0.7,
+    "vwap": 3705.41,
+    "vwap_zscore": -1.72,
     "poc": 3705.6,
     "vah": 3706.6,
-    "val": 3704.18,
+    "val": 3704.08,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
@@ -205,11 +205,11 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BEARISH",
+    "candle_pattern": "BEARISH_ENGULFING",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 20.63
+      "utc_hour": 20.72
     },
     "tech_score": -0.375
   },
