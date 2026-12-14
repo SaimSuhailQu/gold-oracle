@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-13T23:58:40.498121+00:00",
-  "timestamp_epoch": 1797206320,
+  "timestamp": "2026-12-14T00:03:57.799999+00:00",
+  "timestamp_epoch": 1797206637,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5535,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.107,
-  "gold_price": 3755.7,
+  "gold_price": 3758.8,
   "composite": 0.7034,
   "calibration": {
     "a": 0.2002,
@@ -51,7 +51,7 @@
     },
     "fatal_flaws": [
       "FATAL MICROSTRUCTURE FLAW: Price is overextended at +2.0 standard deviations above VWAP; high risk of mean reversion.",
-      "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
+      "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
       "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3705.09,
-    "vwap_zscore": 3.89,
+    "vwap": 3705.12,
+    "vwap_zscore": 3.2,
     "poc": 3705.27,
     "vah": 3705.98,
     "val": 3701.17,
@@ -176,14 +176,14 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3769.45,
-    "ema50": 3907.85,
-    "ema200": 4166.16,
-    "rsi14": 46.0,
-    "macd_hist": 24.707,
+    "ema20": 3769.75,
+    "ema50": 3907.97,
+    "ema200": 4166.19,
+    "rsi14": 46.3,
+    "macd_hist": 24.905,
     "macd_bullish": true,
     "adx14": 25.7,
-    "atr14": 108.12,
+    "atr14": 108.09,
     "trend_strong": true,
     "resistance": 3881.2,
     "support": 3594.8,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "BULLISH_ENGULFING",
+    "candle_pattern": "PIN_BAR_BULLISH",
     "session": {
-      "session": "OFF_HOURS",
+      "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 23.97
+      "utc_hour": 0.05
     },
-    "tech_score": 0.63
+    "tech_score": 0.631
   },
   "news_blackout": {
     "blocked": false,
