@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-14T10:14:02.426730+00:00",
-  "timestamp_epoch": 1797243242,
+  "timestamp": "2026-12-14T10:18:39.255213+00:00",
+  "timestamp_epoch": 1797243519,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5504,
   "p_down": 0.4496,
   "signal": "LONG",
   "raw_signal": "LONG",
-  "size_tier": "QUARTER",
-  "size_mult": 0.25,
+  "size_tier": "FULL",
+  "size_mult": 1.0,
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.1008,
-  "gold_price": 3713.3,
+  "gold_price": 3712.4,
   "composite": 0.7034,
   "calibration": {
     "a": 0.2002,
@@ -34,26 +34,26 @@
   },
   "decision_critic": {
     "is_cleared_to_trade": true,
-    "size_tier": "QUARTER",
-    "size_mult": 0.25,
+    "size_tier": "FULL",
+    "size_mult": 1.0,
     "final_audited_signal": "LONG",
     "evaluated_direction": "LONG",
     "directional_probability": 0.5504,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.546,
+    "mcda_score": 0.586,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5833333333333334,
       "ml_consensus": 0.903,
       "news_sentiment_alignment": 0.7941,
       "technical_trend": 0.1,
-      "auction_location": 0.4
+      "auction_location": 0.6
     },
     "fatal_flaws": [],
     "self_criticisms": [
       "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
     ],
-    "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
+    "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
   "ensemble_ml": {
     "p_ensemble_up": 0.5504,
@@ -164,20 +164,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3688.27,
-    "vwap_zscore": -1.37,
-    "poc": 3669.45,
+    "vwap": 3688.12,
+    "vwap_zscore": -1.7,
+    "poc": 3668.57,
     "vah": 3720.93,
-    "val": 3668.9,
+    "val": 3667.99,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3765.42,
-    "ema50": 3906.18,
-    "ema200": 4165.74,
-    "rsi14": 42.8,
-    "macd_hist": 22.001,
+    "ema20": 3765.33,
+    "ema50": 3906.15,
+    "ema200": 4165.73,
+    "rsi14": 42.7,
+    "macd_hist": 21.944,
     "macd_bullish": true,
     "adx14": 25.6,
     "atr14": 111.06,
@@ -206,7 +206,7 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 10.23
+      "utc_hour": 10.3
     },
     "tech_score": -0.286
   },
