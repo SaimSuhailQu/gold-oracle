@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-14T09:19:09.539348+00:00",
-  "timestamp_epoch": 1797239949,
+  "timestamp": "2026-12-14T09:24:04.427798+00:00",
+  "timestamp_epoch": 1797240244,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.5504,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.1008,
-  "gold_price": 3713.7,
+  "gold_price": 3711.0,
   "composite": 0.7034,
   "calibration": {
     "a": 0.2002,
@@ -52,7 +52,7 @@
     "fatal_flaws": [],
     "self_criticisms": [
       "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average.",
-      "CRITIC WARNING: technical stack is bearish (tech_score=-0.386) against a LONG \u2014 MTF=-1.0, RSI=42.8, structure=UNKNOWN."
+      "CRITIC WARNING: technical stack is bearish (tech_score=-0.386) against a LONG \u2014 MTF=-1.0, RSI=42.7, structure=UNKNOWN."
     ],
     "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
   },
@@ -165,8 +165,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3690.05,
-    "vwap_zscore": -1.31,
+    "vwap": 3689.93,
+    "vwap_zscore": -1.33,
     "poc": 3669.45,
     "vah": 3720.93,
     "val": 3668.9,
@@ -174,11 +174,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3765.45,
-    "ema50": 3906.2,
-    "ema200": 4165.74,
-    "rsi14": 42.8,
-    "macd_hist": 22.027,
+    "ema20": 3765.2,
+    "ema50": 3906.09,
+    "ema200": 4165.71,
+    "rsi14": 42.7,
+    "macd_hist": 21.854,
     "macd_bullish": true,
     "adx14": 25.6,
     "atr14": 111.06,
@@ -207,7 +207,7 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 9.32
+      "utc_hour": 9.4
     },
     "tech_score": -0.386
   },
