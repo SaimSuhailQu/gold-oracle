@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-15T22:18:38.030171+00:00",
-  "timestamp_epoch": 1797373118,
+  "timestamp": "2026-12-15T22:24:04.612574+00:00",
+  "timestamp_epoch": 1797373444,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.5252,
-  "p_down": 0.4748,
+  "p_up": 0.5251,
+  "p_down": 0.4749,
   "signal": "FLAT",
   "raw_signal": "LONG",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0504,
+  "confidence": 0.0502,
   "gold_price": 3724.9,
-  "composite": 0.7396,
+  "composite": 0.739,
   "calibration": {
     "a": 0.1982,
     "b": 0.5529
@@ -25,7 +25,7 @@
     "fed_stance": -1.0196,
     "fear": 0.4647,
     "risk_app": 2.1026,
-    "btc_comp": 2.0271,
+    "btc_comp": 2.0153,
     "etf_flow": -1.0738,
     "momentum": -1.2171,
     "curve": -1.3337,
@@ -38,7 +38,7 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "LONG",
-    "directional_probability": 0.5252,
+    "directional_probability": 0.5251,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.483,
@@ -58,7 +58,7 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.5252,
+    "p_ensemble_up": 0.5251,
     "p_linear_logistic": 0.6436,
     "p_boosted_ml": 0.5398,
     "nlp_sentiment_score": -0.7573
@@ -143,7 +143,7 @@
     "fed_stance": -0.1668,
     "fear": 0.0365,
     "risk_app": 0.229,
-    "btc_comp": 0.0963,
+    "btc_comp": 0.0958,
     "etf_flow": -0.0305,
     "momentum": -0.023,
     "curve": -0.0,
@@ -166,8 +166,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3683.7,
-    "vwap_zscore": 0.2,
+    "vwap": 3683.69,
+    "vwap_zscore": 0.1,
     "poc": 3689.78,
     "vah": 3700.51,
     "val": 3674.96,
@@ -204,13 +204,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BEARISH",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 22.3
+      "utc_hour": 22.4
     },
-    "tech_score": -0.278
+    "tech_score": -0.178
   },
   "news_blackout": {
     "blocked": false,
