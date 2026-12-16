@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-16T21:19:03.226233+00:00",
-  "timestamp_epoch": 1797455943,
+  "timestamp": "2026-12-16T21:23:52.926097+00:00",
+  "timestamp_epoch": 1797456232,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4895,
@@ -12,22 +12,22 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.021,
-  "gold_price": 3674.4,
-  "composite": 0.3773,
+  "gold_price": 3675.3,
+  "composite": 0.3751,
   "calibration": {
     "a": 0.1974,
-    "b": 0.5516
+    "b": 0.5517
   },
   "factor_zscores": {
     "real_rates": 0.872,
     "nom_yield": 1.4872,
     "dollar": -1.5924,
     "fed_stance": -0.9218,
-    "fear": -0.4703,
+    "fear": -0.4929,
     "risk_app": 1.4988,
-    "btc_comp": 2.2002,
+    "btc_comp": 2.191,
     "etf_flow": -1.0634,
-    "momentum": -1.2994,
+    "momentum": -1.2975,
     "curve": -1.0511,
     "duration": 1.3825,
     "cb_regime": 0.5
@@ -44,7 +44,7 @@
     "mcda_score": 0.798,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
-      "ml_consensus": 0.941,
+      "ml_consensus": 0.942,
       "news_sentiment_alignment": 0.8332999999999999,
       "technical_trend": 1.0,
       "auction_location": 0.8
@@ -60,7 +60,7 @@
   },
   "ensemble_ml": {
     "p_ensemble_up": 0.4895,
-    "p_linear_logistic": 0.5976,
+    "p_linear_logistic": 0.5975,
     "p_boosted_ml": 0.539,
     "nlp_sentiment_score": -0.839
   },
@@ -131,20 +131,20 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3911.93,
-  "ma200": 4325.72,
-  "atr14": 40.47,
-  "sl_dollars": 80.94,
-  "tp_dollars": 141.65,
+  "ma50": 3911.94,
+  "ma200": 4325.73,
+  "atr14": 40.41,
+  "sl_dollars": 80.81,
+  "tp_dollars": 141.43,
   "exposure_mult": 1.0,
   "factors": {
     "real_rates": 0.0437,
     "nom_yield": 0.2609,
     "dollar": -0.1998,
     "fed_stance": -0.1514,
-    "fear": -0.0371,
+    "fear": -0.0389,
     "risk_app": 0.1626,
-    "btc_comp": 0.1022,
+    "btc_comp": 0.1017,
     "etf_flow": -0.0308,
     "momentum": -0.0254,
     "curve": -0.0,
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3621.05,
-    "vwap_zscore": 1.17,
+    "vwap": 3620.3,
+    "vwap_zscore": 1.23,
     "poc": 3608.84,
     "vah": 3643.44,
     "val": 3601.7,
@@ -176,11 +176,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3752.55,
-    "ema50": 3889.9,
-    "ema200": 4156.4,
+    "ema20": 3752.63,
+    "ema50": 3889.94,
+    "ema200": 4156.41,
     "rsi14": 41.3,
-    "macd_hist": 14.391,
+    "macd_hist": 14.449,
     "macd_bullish": true,
     "adx14": 24.3,
     "atr14": 110.27,
@@ -209,7 +209,7 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 21.32
+      "utc_hour": 21.38
     },
     "tech_score": 0.406
   },
