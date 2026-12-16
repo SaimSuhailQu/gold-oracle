@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-16T21:34:15.543875+00:00",
-  "timestamp_epoch": 1797456855,
+  "timestamp": "2026-12-16T21:38:44.539960+00:00",
+  "timestamp_epoch": 1797457124,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4894,
@@ -12,8 +12,8 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0212,
-  "gold_price": 3677.7,
-  "composite": 0.3749,
+  "gold_price": 3678.5,
+  "composite": 0.375,
   "calibration": {
     "a": 0.1974,
     "b": 0.5517
@@ -25,9 +25,9 @@
     "fed_stance": -0.9218,
     "fear": -0.4839,
     "risk_app": 1.4988,
-    "btc_comp": 2.1685,
+    "btc_comp": 2.1695,
     "etf_flow": -1.0634,
-    "momentum": -1.2925,
+    "momentum": -1.2909,
     "curve": -1.0511,
     "duration": 1.3825,
     "cb_regime": 0.5
@@ -41,13 +41,13 @@
     "directional_probability": 0.5106,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.798,
+    "mcda_score": 0.838,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
       "ml_consensus": 0.942,
       "news_sentiment_alignment": 0.8332999999999999,
       "technical_trend": 1.0,
-      "auction_location": 0.8
+      "auction_location": 1.0
     },
     "fatal_flaws": [
       "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
@@ -131,11 +131,11 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3911.99,
+  "ma50": 3912.01,
   "ma200": 4325.74,
-  "atr14": 40.24,
-  "sl_dollars": 80.47,
-  "tp_dollars": 140.83,
+  "atr14": 40.18,
+  "sl_dollars": 80.36,
+  "tp_dollars": 140.63,
   "exposure_mult": 1.0,
   "factors": {
     "real_rates": 0.0437,
@@ -144,9 +144,9 @@
     "fed_stance": -0.1514,
     "fear": -0.0382,
     "risk_app": 0.1626,
-    "btc_comp": 0.1007,
+    "btc_comp": 0.1008,
     "etf_flow": -0.0308,
-    "momentum": -0.0253,
+    "momentum": -0.0252,
     "curve": -0.0,
     "duration": 0.2369,
     "cb_regime": 0.0155
@@ -167,20 +167,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3620.39,
-    "vwap_zscore": 1.45,
+    "vwap": 3620.31,
+    "vwap_zscore": 1.52,
     "poc": 3608.84,
-    "vah": 3643.44,
+    "vah": 3642.34,
     "val": 3601.7,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3752.86,
-    "ema50": 3890.03,
+    "ema20": 3752.94,
+    "ema50": 3890.06,
     "ema200": 4156.44,
     "rsi14": 41.5,
-    "macd_hist": 14.602,
+    "macd_hist": 14.653,
     "macd_bullish": true,
     "adx14": 24.3,
     "atr14": 110.27,
@@ -209,7 +209,7 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 21.57
+      "utc_hour": 21.63
     },
     "tech_score": 0.407
   },
