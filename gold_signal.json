@@ -1,65 +1,63 @@
 {
-  "timestamp": "2026-12-16T16:38:59.544113+00:00",
-  "timestamp_epoch": 1797439139,
+  "timestamp": "2026-12-16T16:44:13.422307+00:00",
+  "timestamp_epoch": 1797439453,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4973,
-  "p_down": 0.5027,
-  "signal": "FLAT",
+  "p_up": 0.4966,
+  "p_down": 0.5034,
+  "signal": "SHORT",
   "raw_signal": "FLAT",
-  "size_tier": "FLAT",
-  "size_mult": 0.0,
+  "size_tier": "QUARTER",
+  "size_mult": 0.25,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0054,
+  "confidence": 0.0068,
   "gold_price": 3636.6,
-  "composite": 0.457,
+  "composite": 0.4525,
   "calibration": {
     "a": 0.1974,
-    "b": 0.5513
+    "b": 0.5514
   },
   "factor_zscores": {
-    "real_rates": 0.8814,
-    "nom_yield": 1.6256,
-    "dollar": -1.6029,
+    "real_rates": 0.8531,
+    "nom_yield": 1.6468,
+    "dollar": -1.5819,
     "fed_stance": -0.9218,
-    "fear": -0.1995,
-    "risk_app": 1.7655,
-    "btc_comp": 2.3674,
-    "etf_flow": -1.0418,
+    "fear": -0.1498,
+    "risk_app": 1.7049,
+    "btc_comp": 2.3626,
+    "etf_flow": -1.0423,
     "momentum": -1.3787,
-    "curve": -1.1878,
-    "duration": 1.38,
+    "curve": -1.2089,
+    "duration": 1.3412,
     "cb_regime": 0.5
   },
   "decision_critic": {
-    "is_cleared_to_trade": false,
-    "size_tier": "FLAT",
-    "size_mult": 0.0,
-    "final_audited_signal": "FLAT",
+    "is_cleared_to_trade": true,
+    "size_tier": "QUARTER",
+    "size_mult": 0.25,
+    "final_audited_signal": "SHORT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5027,
+    "directional_probability": 0.5034,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.786,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
-      "ml_consensus": 0.932,
+      "ml_consensus": 0.933,
       "news_sentiment_alignment": 0.7632,
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
-    "fatal_flaws": [
-      "FATAL MICROSTRUCTURE FLAW: Price is overextended at -2.0 standard deviations below VWAP; high risk of short squeeze."
-    ],
+    "fatal_flaws": [],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
     ],
-    "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
+    "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4973,
-    "p_linear_logistic": 0.6069,
+    "p_ensemble_up": 0.4966,
+    "p_linear_logistic": 0.6057,
     "p_boosted_ml": 0.539,
     "nlp_sentiment_score": -0.816
   },
@@ -137,21 +135,21 @@
   "tp_dollars": 151.1,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": 0.0442,
-    "nom_yield": 0.2852,
-    "dollar": -0.2012,
+    "real_rates": 0.0428,
+    "nom_yield": 0.2889,
+    "dollar": -0.1985,
     "fed_stance": -0.1515,
-    "fear": -0.0157,
-    "risk_app": 0.1914,
-    "btc_comp": 0.1098,
+    "fear": -0.0118,
+    "risk_app": 0.1848,
+    "btc_comp": 0.1095,
     "etf_flow": -0.0302,
     "momentum": -0.027,
     "curve": -0.0,
-    "duration": 0.2366,
+    "duration": 0.23,
     "cb_regime": 0.0155
   },
   "model_weights": {
-    "real_rates": 0.0501,
+    "real_rates": 0.0502,
     "nom_yield": 0.1754,
     "dollar": 0.1255,
     "fed_stance": 0.1643,
@@ -161,13 +159,13 @@
     "etf_flow": 0.029,
     "momentum": 0.0196,
     "curve": 0.0,
-    "duration": 0.1714,
+    "duration": 0.1715,
     "cb_regime": 0.031
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3636.45,
-    "vwap_zscore": -2.1,
+    "vwap": 3636.12,
+    "vwap_zscore": -1.87,
     "poc": 3601.38,
     "vah": 3670.02,
     "val": 3600.64,
@@ -208,7 +206,7 @@
     "session": {
       "session": "NEW_YORK",
       "trade_ok": true,
-      "utc_hour": 16.63
+      "utc_hour": 16.73
     },
     "tech_score": -0.304
   },
