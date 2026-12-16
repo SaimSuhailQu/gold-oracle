@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-16T22:59:01.485410+00:00",
-  "timestamp_epoch": 1797461941,
+  "timestamp": "2026-12-16T23:04:05.764342+00:00",
+  "timestamp_epoch": 1797462245,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4863,
@@ -13,7 +13,7 @@
   "short_t": 0.48,
   "confidence": 0.0274,
   "gold_price": 3676.5,
-  "composite": 0.3751,
+  "composite": 0.3752,
   "calibration": {
     "a": 0.1974,
     "b": 0.5517
@@ -25,7 +25,7 @@
     "fed_stance": -0.9218,
     "fear": -0.4839,
     "risk_app": 1.4988,
-    "btc_comp": 2.1745,
+    "btc_comp": 2.1765,
     "etf_flow": -1.0636,
     "momentum": -1.295,
     "curve": -1.0511,
@@ -54,7 +54,7 @@
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.407) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.507) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -144,7 +144,7 @@
     "fed_stance": -0.1514,
     "fear": -0.0382,
     "risk_app": 0.1626,
-    "btc_comp": 0.101,
+    "btc_comp": 0.1011,
     "etf_flow": -0.0308,
     "momentum": -0.0253,
     "curve": -0.0,
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3620.31,
-    "vwap_zscore": 1.26,
+    "vwap": 3620.51,
+    "vwap_zscore": 1.43,
     "poc": 3609.13,
     "vah": 3642.16,
     "val": 3601.0,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "BULLISH_ENGULFING",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 22.98
+      "utc_hour": 23.07
     },
-    "tech_score": 0.407
+    "tech_score": 0.507
   },
   "news_blackout": {
     "blocked": false,
