@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-17T19:44:19.998104+00:00",
-  "timestamp_epoch": 1797536659,
+  "timestamp": "2026-12-17T19:49:18.563527+00:00",
+  "timestamp_epoch": 1797536958,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4605,
-  "p_down": 0.5395,
+  "p_up": 0.4604,
+  "p_down": 0.5396,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.079,
-  "gold_price": 3726.6,
-  "composite": 0.0068,
+  "confidence": 0.0792,
+  "gold_price": 3732.4,
+  "composite": 0.0093,
   "calibration": {
     "a": 0.1966,
     "b": 0.5513
   },
   "factor_zscores": {
-    "real_rates": 0.4828,
+    "real_rates": 0.497,
     "nom_yield": 0.8307,
     "dollar": -1.0983,
     "fed_stance": -0.8993,
-    "fear": -1.0406,
-    "risk_app": 0.6579,
-    "btc_comp": 1.6971,
-    "etf_flow": -1.013,
-    "momentum": -1.0774,
+    "fear": -1.0316,
+    "risk_app": 0.6452,
+    "btc_comp": 1.6991,
+    "etf_flow": -1.0133,
+    "momentum": -1.0655,
     "curve": -0.6347,
-    "duration": 0.55,
+    "duration": 0.5627,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,7 +38,7 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5395,
+    "directional_probability": 0.5396,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.847,
@@ -54,13 +54,13 @@
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.532) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.534) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4605,
-    "p_linear_logistic": 0.5505,
+    "p_ensemble_up": 0.4604,
+    "p_linear_logistic": 0.5504,
     "p_boosted_ml": 0.5357,
     "nlp_sentiment_score": -0.839
   },
@@ -131,24 +131,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3902.93,
-  "ma200": 4318.5,
-  "atr14": 41.87,
-  "sl_dollars": 83.74,
-  "tp_dollars": 146.55,
+  "ma50": 3903.05,
+  "ma200": 4318.53,
+  "atr14": 42.29,
+  "sl_dollars": 84.57,
+  "tp_dollars": 148.0,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": 0.0241,
+    "real_rates": 0.0248,
     "nom_yield": 0.1454,
     "dollar": -0.1384,
-    "fed_stance": -0.148,
-    "fear": -0.0827,
-    "risk_app": 0.0712,
-    "btc_comp": 0.0774,
+    "fed_stance": -0.1481,
+    "fear": -0.082,
+    "risk_app": 0.0698,
+    "btc_comp": 0.0775,
     "etf_flow": -0.0299,
-    "momentum": -0.0216,
+    "momentum": -0.0214,
     "curve": -0.0,
-    "duration": 0.0941,
+    "duration": 0.0963,
     "cb_regime": 0.0152
   },
   "model_weights": {
@@ -157,7 +157,7 @@
     "dollar": 0.126,
     "fed_stance": 0.1646,
     "fear": 0.0794,
-    "risk_app": 0.1082,
+    "risk_app": 0.1083,
     "btc_comp": 0.0456,
     "etf_flow": 0.0295,
     "momentum": 0.0201,
@@ -167,20 +167,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3664.15,
-    "vwap_zscore": 2.19,
+    "vwap": 3664.41,
+    "vwap_zscore": 1.89,
     "poc": 3665.58,
-    "vah": 3666.11,
-    "val": 3650.22,
+    "vah": 3689.42,
+    "val": 3651.28,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3747.01,
-    "ema50": 3882.16,
-    "ema200": 4151.77,
-    "rsi14": 46.4,
-    "macd_hist": 13.066,
+    "ema20": 3747.56,
+    "ema50": 3882.38,
+    "ema200": 4151.83,
+    "rsi14": 46.8,
+    "macd_hist": 13.436,
     "macd_bullish": true,
     "adx14": 23.7,
     "atr14": 109.56,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "BULLISH_ENGULFING",
+    "candle_pattern": "PIN_BAR_BULLISH",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 19.73
+      "utc_hour": 19.82
     },
-    "tech_score": 0.532
+    "tech_score": 0.534
   },
   "news_blackout": {
     "blocked": false,
