@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-17T17:09:05.755993+00:00",
-  "timestamp_epoch": 1797527345,
+  "timestamp": "2026-12-17T17:13:50.795634+00:00",
+  "timestamp_epoch": 1797527630,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4592,
-  "p_down": 0.5408,
+  "p_up": 0.4597,
+  "p_down": 0.5403,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0816,
-  "gold_price": 3698.2,
-  "composite": 0.0169,
+  "confidence": 0.0806,
+  "gold_price": 3707.2,
+  "composite": 0.0232,
   "calibration": {
     "a": 0.1966,
     "b": 0.5513
   },
   "factor_zscores": {
     "real_rates": 0.592,
-    "nom_yield": 0.8307,
-    "dollar": -1.1518,
+    "nom_yield": 0.8521,
+    "dollar": -1.1619,
     "fed_stance": -0.9189,
-    "fear": -0.946,
-    "risk_app": 0.6833,
-    "btc_comp": 1.6427,
-    "etf_flow": -1.0003,
-    "momentum": -1.1362,
-    "curve": -0.6452,
-    "duration": 0.5944,
+    "fear": -0.9482,
+    "risk_app": 0.716,
+    "btc_comp": 1.68,
+    "etf_flow": -1.0005,
+    "momentum": -1.1175,
+    "curve": -0.6664,
+    "duration": 0.5855,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,7 +38,7 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5408,
+    "directional_probability": 0.5403,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.847,
@@ -54,13 +54,13 @@
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.421) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.424) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4592,
-    "p_linear_logistic": 0.5484,
+    "p_ensemble_up": 0.4597,
+    "p_linear_logistic": 0.5491,
     "p_boosted_ml": 0.5357,
     "nlp_sentiment_score": -0.839
   },
@@ -131,30 +131,30 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3902.36,
-  "ma200": 4318.36,
-  "atr14": 39.84,
-  "sl_dollars": 79.69,
-  "tp_dollars": 139.45,
+  "ma50": 3902.54,
+  "ma200": 4318.41,
+  "atr14": 40.49,
+  "sl_dollars": 80.97,
+  "tp_dollars": 141.7,
   "exposure_mult": 1.0,
   "factors": {
     "real_rates": 0.0295,
-    "nom_yield": 0.1454,
-    "dollar": -0.1452,
+    "nom_yield": 0.1492,
+    "dollar": -0.1465,
     "fed_stance": -0.1513,
-    "fear": -0.0751,
-    "risk_app": 0.074,
-    "btc_comp": 0.075,
+    "fear": -0.0753,
+    "risk_app": 0.0775,
+    "btc_comp": 0.0766,
     "etf_flow": -0.0295,
-    "momentum": -0.0228,
+    "momentum": -0.0225,
     "curve": -0.0,
-    "duration": 0.1017,
+    "duration": 0.1002,
     "cb_regime": 0.0152
   },
   "model_weights": {
     "real_rates": 0.0498,
     "nom_yield": 0.1751,
-    "dollar": 0.126,
+    "dollar": 0.1261,
     "fed_stance": 0.1646,
     "fear": 0.0794,
     "risk_app": 0.1082,
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3659.14,
-    "vwap_zscore": 2.24,
+    "vwap": 3659.17,
+    "vwap_zscore": 1.74,
     "poc": 3657.64,
     "vah": 3666.44,
     "val": 3655.35,
@@ -176,11 +176,11 @@
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3744.3,
-    "ema50": 3881.04,
-    "ema200": 4151.49,
-    "rsi14": 44.2,
-    "macd_hist": 11.254,
+    "ema20": 3745.16,
+    "ema50": 3881.4,
+    "ema200": 4151.58,
+    "rsi14": 44.9,
+    "macd_hist": 11.828,
     "macd_bullish": true,
     "adx14": 23.9,
     "atr14": 108.07,
@@ -209,9 +209,9 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 17.15
+      "utc_hour": 17.22
     },
-    "tech_score": 0.421
+    "tech_score": 0.424
   },
   "news_blackout": {
     "blocked": false,
