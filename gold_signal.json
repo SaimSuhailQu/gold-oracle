@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-17T22:58:43.537059+00:00",
-  "timestamp_epoch": 1797548323,
+  "timestamp": "2026-12-17T23:04:11.676454+00:00",
+  "timestamp_epoch": 1797548651,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4645,
-  "p_down": 0.5355,
+  "p_up": 0.4646,
+  "p_down": 0.5354,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.071,
+  "confidence": 0.0708,
   "gold_price": 3714.2,
-  "composite": -0.0002,
+  "composite": 0.0008,
   "calibration": {
     "a": 0.1966,
     "b": 0.5513
@@ -25,7 +25,7 @@
     "fed_stance": -0.8993,
     "fear": -1.0519,
     "risk_app": 0.5914,
-    "btc_comp": 1.7314,
+    "btc_comp": 1.7542,
     "etf_flow": -1.0204,
     "momentum": -1.103,
     "curve": -0.677,
@@ -38,7 +38,7 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5355,
+    "directional_probability": 0.5354,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.787,
@@ -58,8 +58,8 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4645,
-    "p_linear_logistic": 0.5496,
+    "p_ensemble_up": 0.4646,
+    "p_linear_logistic": 0.5497,
     "p_boosted_ml": 0.5357,
     "nlp_sentiment_score": -0.7933
   },
@@ -143,7 +143,7 @@
     "fed_stance": -0.148,
     "fear": -0.0836,
     "risk_app": 0.064,
-    "btc_comp": 0.0789,
+    "btc_comp": 0.0799,
     "etf_flow": -0.0301,
     "momentum": -0.0222,
     "curve": -0.0,
@@ -166,8 +166,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3670.44,
-    "vwap_zscore": 0.4,
+    "vwap": 3670.55,
+    "vwap_zscore": 0.35,
     "poc": 3665.58,
     "vah": 3693.66,
     "val": 3650.22,
@@ -204,13 +204,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BULLISH",
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 22.97
+      "utc_hour": 23.07
     },
-    "tech_score": -0.073
+    "tech_score": -0.273
   },
   "news_blackout": {
     "blocked": false,
