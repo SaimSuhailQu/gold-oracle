@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-17T20:24:33.103613+00:00",
-  "timestamp_epoch": 1797539073,
+  "timestamp": "2026-12-17T20:29:08.656624+00:00",
+  "timestamp_epoch": 1797539348,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4632,
-  "p_down": 0.5368,
+  "p_up": 0.4629,
+  "p_down": 0.5371,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0736,
-  "gold_price": 3729.6,
-  "composite": 0.0049,
+  "confidence": 0.0742,
+  "gold_price": 3728.7,
+  "composite": -0.0004,
   "calibration": {
     "a": 0.1966,
     "b": 0.5513
   },
   "factor_zscores": {
-    "real_rates": 0.4828,
+    "real_rates": 0.4638,
     "nom_yield": 0.8735,
     "dollar": -1.0771,
     "fed_stance": -0.8993,
     "fear": -1.0969,
-    "risk_app": 0.6106,
-    "btc_comp": 1.6806,
-    "etf_flow": -1.0163,
-    "momentum": -1.0713,
+    "risk_app": 0.6061,
+    "btc_comp": 1.6721,
+    "etf_flow": -1.0166,
+    "momentum": -1.0731,
     "curve": -0.677,
-    "duration": 0.5398,
+    "duration": 0.5195,
     "cb_regime": 0.5
   },
   "decision_critic": {
@@ -38,13 +38,13 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5368,
+    "directional_probability": 0.5371,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.835,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
-      "ml_consensus": 0.985,
+      "ml_consensus": 0.986,
       "news_sentiment_alignment": 0.75,
       "technical_trend": 1.0,
       "auction_location": 1.0
@@ -54,13 +54,13 @@
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.333) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.432) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4632,
-    "p_linear_logistic": 0.5503,
+    "p_ensemble_up": 0.4629,
+    "p_linear_logistic": 0.5498,
     "p_boosted_ml": 0.5357,
     "nlp_sentiment_score": -0.8113
   },
@@ -131,24 +131,24 @@
     ],
     "last_updated": "2026-10-10T06:02:36.414008+00:00"
   },
-  "ma50": 3902.99,
+  "ma50": 3902.97,
   "ma200": 4318.52,
-  "atr14": 42.09,
-  "sl_dollars": 84.17,
-  "tp_dollars": 147.3,
+  "atr14": 42.02,
+  "sl_dollars": 84.04,
+  "tp_dollars": 147.08,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": 0.0241,
+    "real_rates": 0.0231,
     "nom_yield": 0.1529,
     "dollar": -0.1357,
     "fed_stance": -0.148,
     "fear": -0.0872,
-    "risk_app": 0.0661,
-    "btc_comp": 0.0767,
+    "risk_app": 0.0656,
+    "btc_comp": 0.0763,
     "etf_flow": -0.03,
     "momentum": -0.0215,
     "curve": -0.0,
-    "duration": 0.0924,
+    "duration": 0.0889,
     "cb_regime": 0.0152
   },
   "model_weights": {
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3665.92,
-    "vwap_zscore": 1.54,
+    "vwap": 3666.19,
+    "vwap_zscore": 1.73,
     "poc": 3665.58,
     "vah": 3693.66,
     "val": 3650.22,
@@ -176,11 +176,11 @@
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3747.29,
-    "ema50": 3882.27,
+    "ema20": 3747.21,
+    "ema50": 3882.24,
     "ema200": 4151.8,
-    "rsi14": 46.6,
-    "macd_hist": 13.258,
+    "rsi14": 46.5,
+    "macd_hist": 13.2,
     "macd_bullish": true,
     "adx14": 23.7,
     "atr14": 109.56,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "BEARISH_ENGULFING",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 20.4
+      "utc_hour": 20.48
     },
-    "tech_score": 0.333
+    "tech_score": 0.432
   },
   "news_blackout": {
     "blocked": false,
