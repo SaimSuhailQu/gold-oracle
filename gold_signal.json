@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T13:29:45.651958+00:00",
-  "timestamp_epoch": 1797514185,
+  "timestamp": "2026-12-17T13:34:11.998609+00:00",
+  "timestamp_epoch": 1797514451,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4883,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0234,
-  "gold_price": 3703.2,
+  "gold_price": 3705.6,
   "composite": 0.3732,
   "calibration": {
     "a": 0.1974,
@@ -41,18 +41,18 @@
     "directional_probability": 0.5117,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.845,
+    "mcda_score": 0.805,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
       "ml_consensus": 0.942,
       "news_sentiment_alignment": 0.875,
       "technical_trend": 1.0,
-      "auction_location": 1.0
+      "auction_location": 0.8
     },
     "fatal_flaws": [],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.523) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.424) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
   },
@@ -165,20 +165,20 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3659.46,
-    "vwap_zscore": 3.11,
-    "poc": 3658.0,
-    "vah": 3666.56,
-    "val": 3654.92,
+    "vwap": 3659.62,
+    "vwap_zscore": 0.98,
+    "poc": 3657.9,
+    "vah": 3666.4,
+    "val": 3655.27,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3744.78,
-    "ema50": 3881.24,
-    "ema200": 4151.54,
-    "rsi14": 44.6,
-    "macd_hist": 11.573,
+    "ema20": 3745.01,
+    "ema50": 3881.33,
+    "ema200": 4151.57,
+    "rsi14": 44.8,
+    "macd_hist": 11.726,
     "macd_bullish": true,
     "adx14": 23.9,
     "atr14": 108.07,
@@ -203,13 +203,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BULLISH",
+    "candle_pattern": null,
     "session": {
       "session": "NEW_YORK",
       "trade_ok": true,
-      "utc_hour": 13.48
+      "utc_hour": 13.57
     },
-    "tech_score": 0.523
+    "tech_score": 0.424
   },
   "news_blackout": {
     "blocked": false,
