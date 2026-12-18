@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-18T08:49:02.610338+00:00",
-  "timestamp_epoch": 1797583742,
+  "timestamp": "2026-12-18T08:54:07.936997+00:00",
+  "timestamp_epoch": 1797584047,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4889,
-  "p_down": 0.5111,
+  "p_up": 0.4896,
+  "p_down": 0.5104,
   "signal": "SHORT",
   "raw_signal": "FLAT",
   "size_tier": "QUARTER",
   "size_mult": 0.25,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0222,
-  "gold_price": 3685.5,
-  "composite": 0.006,
+  "confidence": 0.0208,
+  "gold_price": 3686.5,
+  "composite": 0.0127,
   "calibration": {
-    "a": 0.1966,
-    "b": 0.5513
+    "a": 0.1979,
+    "b": 0.5543
   },
   "factor_zscores": {
     "real_rates": 0.4495,
@@ -38,13 +38,13 @@
     "size_mult": 0.25,
     "final_audited_signal": "SHORT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5111,
+    "directional_probability": 0.5104,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.72,
+    "mcda_score": 0.719,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
-      "ml_consensus": 0.986,
+      "ml_consensus": 0.984,
       "news_sentiment_alignment": 0.25,
       "technical_trend": 1.0,
       "auction_location": 0.8
@@ -56,9 +56,9 @@
     "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4889,
-    "p_linear_logistic": 0.5501,
-    "p_boosted_ml": 0.5357,
+    "p_ensemble_up": 0.4896,
+    "p_linear_logistic": 0.5515,
+    "p_boosted_ml": 0.5353,
     "nlp_sentiment_score": -0.552
   },
   "ai_sentiment": {
@@ -135,52 +135,52 @@
   "tp_dollars": 148.55,
   "exposure_mult": 1.0,
   "factors": {
-    "real_rates": 0.0224,
-    "nom_yield": 0.1529,
-    "dollar": -0.1344,
-    "fed_stance": -0.1481,
-    "fear": -0.0836,
-    "risk_app": 0.064,
-    "btc_comp": 0.0843,
-    "etf_flow": -0.0301,
-    "momentum": -0.0213,
+    "real_rates": 0.022,
+    "nom_yield": 0.1527,
+    "dollar": -0.133,
+    "fed_stance": -0.1474,
+    "fear": -0.0854,
+    "risk_app": 0.0651,
+    "btc_comp": 0.0872,
+    "etf_flow": -0.029,
+    "momentum": -0.0195,
     "curve": -0.0,
-    "duration": 0.0846,
-    "cb_regime": 0.0152
+    "duration": 0.0844,
+    "cb_regime": 0.0158
   },
   "model_weights": {
-    "real_rates": 0.0499,
-    "nom_yield": 0.175,
-    "dollar": 0.126,
-    "fed_stance": 0.1646,
-    "fear": 0.0795,
-    "risk_app": 0.1083,
-    "btc_comp": 0.0455,
-    "etf_flow": 0.0295,
-    "momentum": 0.0201,
+    "real_rates": 0.049,
+    "nom_yield": 0.1748,
+    "dollar": 0.1248,
+    "fed_stance": 0.1639,
+    "fear": 0.0812,
+    "risk_app": 0.11,
+    "btc_comp": 0.0471,
+    "etf_flow": 0.0285,
+    "momentum": 0.0184,
     "curve": 0.0,
-    "duration": 0.1712,
-    "cb_regime": 0.0304
+    "duration": 0.1708,
+    "cb_regime": 0.0315
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3663.89,
-    "vwap_zscore": -1.66,
-    "poc": 3655.06,
-    "vah": 3685.4,
-    "val": 3646.87,
+    "vwap": 3663.6,
+    "vwap_zscore": -1.52,
+    "poc": 3657.67,
+    "vah": 3685.64,
+    "val": 3646.57,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3741.84,
-    "ema50": 3874.75,
-    "ema200": 4147.21,
+    "ema20": 3741.93,
+    "ema50": 3874.79,
+    "ema200": 4147.22,
     "rsi14": 43.9,
-    "macd_hist": 11.209,
+    "macd_hist": 11.273,
     "macd_bullish": true,
     "adx14": 23.2,
-    "atr14": 105.3,
+    "atr14": 105.29,
     "trend_strong": false,
     "resistance": 3881.2,
     "support": 3632.7,
@@ -202,13 +202,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 8.82
+      "utc_hour": 8.9
     },
-    "tech_score": -0.181
+    "tech_score": -0.281
   },
   "news_blackout": {
     "blocked": false,
