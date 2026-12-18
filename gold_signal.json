@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-18T22:34:04.350323+00:00",
-  "timestamp_epoch": 1797633244,
+  "timestamp": "2026-12-18T22:39:21.686249+00:00",
+  "timestamp_epoch": 1797633561,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4595,
-  "p_down": 0.5405,
+  "p_up": 0.4594,
+  "p_down": 0.5406,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.081,
+  "confidence": 0.0812,
   "gold_price": 3675.1,
-  "composite": -0.3598,
+  "composite": -0.3605,
   "calibration": {
     "a": 0.1959,
     "b": 0.5519
@@ -25,7 +25,7 @@
     "fed_stance": -0.9758,
     "fear": -2.5887,
     "risk_app": -0.3414,
-    "btc_comp": 1.6235,
+    "btc_comp": 1.6061,
     "etf_flow": -0.9999,
     "momentum": -1.1396,
     "curve": -0.6904,
@@ -38,13 +38,13 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5405,
+    "directional_probability": 0.5406,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
     "mcda_score": 0.749,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5833333333333333,
-      "ml_consensus": 0.975,
+      "ml_consensus": 0.974,
       "news_sentiment_alignment": 0.3235,
       "technical_trend": 1.0,
       "auction_location": 0.8
@@ -59,8 +59,8 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4595,
-    "p_linear_logistic": 0.5092,
+    "p_ensemble_up": 0.4594,
+    "p_linear_logistic": 0.5091,
     "p_boosted_ml": 0.5347,
     "nlp_sentiment_score": -0.6027
   },
@@ -144,7 +144,7 @@
     "fed_stance": -0.1607,
     "fear": -0.2084,
     "risk_app": -0.037,
-    "btc_comp": 0.0725,
+    "btc_comp": 0.0717,
     "etf_flow": -0.03,
     "momentum": -0.0234,
     "curve": -0.0,
@@ -158,7 +158,7 @@
     "fed_stance": 0.1647,
     "fear": 0.0805,
     "risk_app": 0.1083,
-    "btc_comp": 0.0446,
+    "btc_comp": 0.0447,
     "etf_flow": 0.03,
     "momentum": 0.0206,
     "curve": 0.0,
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3625.42,
-    "vwap_zscore": 0.78,
+    "vwap": 3625.46,
+    "vwap_zscore": 0.8,
     "poc": 3625.19,
     "vah": 3633.21,
     "val": 3614.62,
@@ -209,7 +209,7 @@
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 22.57
+      "utc_hour": 22.65
     },
     "tech_score": 0.416
   },
