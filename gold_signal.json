@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-18T23:04:09.772547+00:00",
-  "timestamp_epoch": 1797635049,
+  "timestamp": "2026-12-18T23:09:12.224261+00:00",
+  "timestamp_epoch": 1797635352,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4824,
@@ -54,7 +54,7 @@
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.317) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.416) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -168,7 +168,7 @@
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
     "vwap": 3625.56,
-    "vwap_zscore": 0.89,
+    "vwap_zscore": 0.83,
     "poc": 3625.19,
     "vah": 3633.21,
     "val": 3614.62,
@@ -205,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "PIN_BAR_BEARISH",
+    "candle_pattern": null,
     "session": {
       "session": "OFF_HOURS",
       "trade_ok": false,
-      "utc_hour": 23.07
+      "utc_hour": 23.15
     },
-    "tech_score": 0.317
+    "tech_score": 0.416
   },
   "news_blackout": {
     "blocked": false,
