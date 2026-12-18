@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-18T07:28:46.992318+00:00",
-  "timestamp_epoch": 1797578926,
+  "timestamp": "2026-12-18T07:34:27.208568+00:00",
+  "timestamp_epoch": 1797579267,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4896,
-  "p_down": 0.5104,
-  "signal": "SHORT",
-  "raw_signal": "FLAT",
-  "size_tier": "QUARTER",
-  "size_mult": 0.25,
+  "p_up": 0.5645,
+  "p_down": 0.4355,
+  "signal": "LONG",
+  "raw_signal": "LONG",
+  "size_tier": "FULL",
+  "size_mult": 1.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0208,
-  "gold_price": 3687.3,
+  "confidence": 0.129,
+  "gold_price": 3687.5,
   "composite": 0.0127,
   "calibration": {
     "a": 0.1979,
@@ -34,48 +34,48 @@
   },
   "decision_critic": {
     "is_cleared_to_trade": true,
-    "size_tier": "QUARTER",
-    "size_mult": 0.25,
-    "final_audited_signal": "SHORT",
-    "evaluated_direction": "SHORT",
-    "directional_probability": 0.5104,
+    "size_tier": "FULL",
+    "size_mult": 1.0,
+    "final_audited_signal": "LONG",
+    "evaluated_direction": "LONG",
+    "directional_probability": 0.5645,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.719,
+    "mcda_score": 0.647,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
       "ml_consensus": 0.984,
-      "news_sentiment_alignment": 0.25,
-      "technical_trend": 1.0,
-      "auction_location": 0.8
+      "news_sentiment_alignment": 1.5,
+      "technical_trend": 0.1,
+      "auction_location": 0.4
     },
     "fatal_flaws": [],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
+      "CRITIC WARNING: Counter-trend trade: Gold is trading beneath its 50-day moving average."
     ],
-    "audit_verdict_summary": "TRADE APPROVED \u2014 QUARTER SIZE (exploratory: gathers out-of-sample data at 0.25x risk)"
+    "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4896,
+    "p_ensemble_up": 0.5645,
     "p_linear_logistic": 0.5515,
     "p_boosted_ml": 0.5353,
-    "nlp_sentiment_score": -0.552
+    "nlp_sentiment_score": 0.1963
   },
   "ai_sentiment": {
-    "sentiment_score": 0.25,
-    "bullish_indicators": 5,
-    "bearish_indicators": 3,
-    "sample_headlines_analyzed": 14,
+    "sentiment_score": 1.0,
+    "bullish_indicators": 4,
+    "bearish_indicators": 0,
+    "sample_headlines_analyzed": 3,
     "narrative_blend": {
-      "news": 0.25,
+      "news": 1.0,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.125
+      "blended": 0.5
     },
     "narrative_zscore": {
-      "z": -1.656,
-      "mean": 0.3868,
-      "std": 0.1581,
+      "z": 0.589,
+      "mean": 0.4181,
+      "std": 0.1392,
       "n": 12
     }
   },
@@ -164,8 +164,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3668.1,
-    "vwap_zscore": -1.51,
+    "vwap": 3667.84,
+    "vwap_zscore": -1.48,
     "poc": 3651.15,
     "vah": 3689.57,
     "val": 3650.68,
@@ -173,11 +173,11 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3742.01,
+    "ema20": 3742.03,
     "ema50": 3874.82,
     "ema200": 4147.23,
     "rsi14": 44.0,
-    "macd_hist": 11.324,
+    "macd_hist": 11.337,
     "macd_bullish": true,
     "adx14": 23.2,
     "atr14": 105.18,
@@ -206,7 +206,7 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 7.47
+      "utc_hour": 7.57
     },
     "tech_score": -0.18
   },
