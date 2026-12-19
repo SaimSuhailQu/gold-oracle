@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-19T01:48:53.429445+00:00",
-  "timestamp_epoch": 1797644933,
+  "timestamp": "2026-12-19T01:54:08.548737+00:00",
+  "timestamp_epoch": 1797645248,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4736,
-  "p_down": 0.5264,
+  "p_up": 0.4916,
+  "p_down": 0.5084,
   "signal": "FLAT",
-  "raw_signal": "SHORT",
+  "raw_signal": "FLAT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0528,
+  "confidence": 0.0168,
   "gold_price": 3675.1,
   "composite": 0.006,
   "calibration": {
@@ -38,14 +38,14 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5264,
+    "directional_probability": 0.5084,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.757,
+    "mcda_score": 0.714,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5,
       "ml_consensus": 0.986,
-      "news_sentiment_alignment": 0.5,
+      "news_sentiment_alignment": 0.2143,
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
@@ -59,26 +59,26 @@
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4736,
+    "p_ensemble_up": 0.4916,
     "p_linear_logistic": 0.5501,
     "p_boosted_ml": 0.5357,
-    "nlp_sentiment_score": -0.7053
+    "nlp_sentiment_score": -0.5257
   },
   "ai_sentiment": {
-    "sentiment_score": 0.0,
+    "sentiment_score": 0.2857,
     "bullish_indicators": 9,
-    "bearish_indicators": 9,
+    "bearish_indicators": 5,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.0,
+      "news": 0.286,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.0
+      "blended": 0.143
     },
     "narrative_zscore": {
-      "z": -2.116,
-      "mean": 0.3764,
-      "std": 0.1779,
+      "z": -1.577,
+      "mean": 0.3883,
+      "std": 0.1557,
       "n": 12
     }
   },
@@ -167,13 +167,13 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3627.27,
-    "vwap_zscore": 1.01,
+    "vwap": 3627.3,
+    "vwap_zscore": 0.81,
     "poc": 3625.19,
-    "vah": 3631.93,
+    "vah": 3633.85,
     "val": 3624.87,
     "audit_verdict": "STAND_ASIDE",
-    "audit_confidence": 0.4
+    "audit_confidence": 0.0
   },
   "technicals": {
     "ema20": 3740.85,
@@ -209,7 +209,7 @@
     "session": {
       "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 1.8
+      "utc_hour": 1.9
     },
     "tech_score": 0.516
   },
