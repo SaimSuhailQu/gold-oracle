@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T11:08:48.365737+00:00",
-  "timestamp_epoch": 1797678528,
+  "timestamp": "2026-12-19T11:14:08.627401+00:00",
+  "timestamp_epoch": 1797678848,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4597,
@@ -51,7 +51,8 @@
     },
     "fatal_flaws": [],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
+      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.517) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
@@ -164,9 +165,9 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3632.86,
-    "vwap_zscore": 0.44,
-    "poc": 3633.0,
+    "vwap": 3632.88,
+    "vwap_zscore": 0.4,
+    "poc": 3633.57,
     "vah": 3635.19,
     "val": 3630.05,
     "audit_verdict": "STAND_ASIDE",
@@ -185,11 +186,11 @@
     "resistance": 3881.2,
     "support": 3632.7,
     "mtf_trends": {
-      "M5": -1
+      "M5": 1
     },
-    "mtf_score": -1.0,
-    "mtf_aligned_bull": false,
-    "mtf_aligned_bear": true,
+    "mtf_score": 1.0,
+    "mtf_aligned_bull": true,
+    "mtf_aligned_bear": false,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -206,9 +207,9 @@
     "session": {
       "session": "LONDON",
       "trade_ok": true,
-      "utc_hour": 11.13
+      "utc_hour": 11.23
     },
-    "tech_score": -0.083
+    "tech_score": 0.517
   },
   "news_blackout": {
     "blocked": false,
