@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20T13:39:05.538648+00:00",
-  "timestamp_epoch": 1797773945,
+  "timestamp": "2026-12-20T13:44:10.264297+00:00",
+  "timestamp_epoch": 1797774250,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4929,
@@ -41,13 +41,13 @@
     "directional_probability": 0.5071,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.702,
+    "mcda_score": 0.742,
     "mcda_criteria_scores": {
       "macro_alignment": 0.5833333333333333,
       "ml_consensus": 0.981,
       "news_sentiment_alignment": 0.0,
       "technical_trend": 1.0,
-      "auction_location": 0.8
+      "auction_location": 1.0
     },
     "fatal_flaws": [],
     "self_criticisms": [
@@ -165,8 +165,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3629.52,
-    "vwap_zscore": 0.73,
+    "vwap": 3629.5,
+    "vwap_zscore": 1.65,
     "poc": 3629.14,
     "vah": 3634.15,
     "val": 3628.37,
@@ -207,7 +207,7 @@
     "session": {
       "session": "NEW_YORK",
       "trade_ok": true,
-      "utc_hour": 13.65
+      "utc_hour": 13.73
     },
     "tech_score": 0.417
   },
