@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20T23:59:00.985628+00:00",
-  "timestamp_epoch": 1797811140,
+  "timestamp": "2026-12-21T00:04:06.482993+00:00",
+  "timestamp_epoch": 1797811446,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4936,
@@ -12,7 +12,7 @@
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.0128,
-  "gold_price": 3690.2,
+  "gold_price": 3692.9,
   "composite": -0.3301,
   "calibration": {
     "a": 0.1972,
@@ -50,11 +50,11 @@
       "auction_location": 1.0
     },
     "fatal_flaws": [
-      "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
+      "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.422) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.423) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
@@ -167,8 +167,8 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3631.22,
-    "vwap_zscore": 4.67,
+    "vwap": 3631.31,
+    "vwap_zscore": 3.44,
     "poc": 3629.03,
     "vah": 3632.42,
     "val": 3628.35,
@@ -176,14 +176,14 @@
     "audit_confidence": 0.0
   },
   "technicals": {
-    "ema20": 3736.27,
-    "ema50": 3867.22,
-    "ema200": 4142.59,
-    "rsi14": 44.4,
-    "macd_hist": 9.699,
+    "ema20": 3736.52,
+    "ema50": 3867.33,
+    "ema200": 4142.62,
+    "rsi14": 44.6,
+    "macd_hist": 9.871,
     "macd_bullish": true,
     "adx14": 23.3,
-    "atr14": 101.61,
+    "atr14": 101.84,
     "trend_strong": false,
     "resistance": 3881.2,
     "support": 3632.7,
@@ -207,11 +207,11 @@
     },
     "candle_pattern": null,
     "session": {
-      "session": "OFF_HOURS",
+      "session": "ASIAN",
       "trade_ok": false,
-      "utc_hour": 23.98
+      "utc_hour": 0.07
     },
-    "tech_score": 0.422
+    "tech_score": 0.423
   },
   "news_blackout": {
     "blocked": false,
