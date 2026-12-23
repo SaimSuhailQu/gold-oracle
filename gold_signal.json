@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-23T15:16:06.504348+00:00",
-  "timestamp_epoch": 1798038966,
+  "timestamp": "2026-12-23T20:47:24.663034+00:00",
+  "timestamp_epoch": 1798058844,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4506,
-  "p_down": 0.5494,
+  "p_up": 0.4255,
+  "p_down": 0.5745,
   "signal": "FLAT",
   "raw_signal": "SHORT",
   "size_tier": "FLAT",
   "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.0988,
-  "gold_price": 3590.2,
+  "confidence": 0.149,
+  "gold_price": 3635.6,
   "composite": -0.7334,
   "calibration": {
     "a": 0.1979,
@@ -38,46 +38,47 @@
     "size_mult": 0.0,
     "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5494,
+    "directional_probability": 0.5745,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.734,
+    "mcda_score": 0.831,
     "mcda_criteria_scores": {
       "macro_alignment": 0.6666666666666667,
       "ml_consensus": 0.945,
-      "news_sentiment_alignment": 0.125,
+      "news_sentiment_alignment": 0.5,
       "technical_trend": 1.0,
-      "auction_location": 0.8
+      "auction_location": 1.0
     },
     "fatal_flaws": [
-      "FATAL MICROSTRUCTURE FLAW: Price is overextended at -2.0 standard deviations below VWAP; high risk of short squeeze."
+      "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
     ],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
+      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.409) against a SHORT."
     ],
     "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4506,
+    "p_ensemble_up": 0.4255,
     "p_linear_logistic": 0.4735,
     "p_boosted_ml": 0.5281,
-    "nlp_sentiment_score": -0.454
+    "nlp_sentiment_score": -0.7053
   },
   "ai_sentiment": {
-    "sentiment_score": 0.375,
-    "bullish_indicators": 11,
-    "bearish_indicators": 5,
+    "sentiment_score": 0.0,
+    "bullish_indicators": 9,
+    "bearish_indicators": 9,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.375,
+      "news": 0.0,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.188
+      "blended": 0.0
     },
     "narrative_zscore": {
-      "z": -1.362,
-      "mean": 0.392,
-      "std": 0.1502,
+      "z": -2.116,
+      "mean": 0.3764,
+      "std": 0.1779,
       "n": 12
     }
   },
@@ -166,32 +167,32 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3577.09,
-    "vwap_zscore": -2.62,
-    "poc": 3582.23,
-    "vah": 3589.53,
-    "val": 3564.94,
+    "vwap": 3576.62,
+    "vwap_zscore": 1.54,
+    "poc": 3582.11,
+    "vah": 3589.87,
+    "val": 3557.94,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.4
   },
   "technicals": {
-    "ema20": 3707.01,
-    "ema50": 3844.6,
-    "ema200": 4131.29,
-    "rsi14": 38.4,
-    "macd_hist": -1.654,
-    "macd_bullish": false,
+    "ema20": 3711.33,
+    "ema50": 3846.38,
+    "ema200": 4131.74,
+    "rsi14": 41.8,
+    "macd_hist": 1.243,
+    "macd_bullish": true,
     "adx14": 24.3,
-    "atr14": 98.51,
+    "atr14": 99.6,
     "trend_strong": false,
     "resistance": 3881.2,
     "support": 3632.7,
     "mtf_trends": {
-      "M5": -1
+      "M5": 1
     },
-    "mtf_score": -1.0,
-    "mtf_aligned_bull": false,
-    "mtf_aligned_bear": true,
+    "mtf_score": 1.0,
+    "mtf_aligned_bull": true,
+    "mtf_aligned_bear": false,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -204,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": "BEARISH_ENGULFING",
+    "candle_pattern": null,
     "session": {
-      "session": "NEW_YORK",
-      "trade_ok": true,
-      "utc_hour": 15.27
+      "session": "OFF_HOURS",
+      "trade_ok": false,
+      "utc_hour": 20.78
     },
-    "tech_score": -0.608
+    "tech_score": 0.409
   },
   "news_blackout": {
     "blocked": false,
