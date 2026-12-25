@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-25T14:43:06.294814+00:00",
-  "timestamp_epoch": 1798209786,
+  "timestamp": "2026-12-25T20:15:20.096944+00:00",
+  "timestamp_epoch": 1798229720,
   "symbol": "XAUUSD",
   "horizon_days": 20,
   "p_up": 0.4075,
   "p_down": 0.5925,
-  "signal": "SHORT",
+  "signal": "FLAT",
   "raw_signal": "SHORT",
-  "size_tier": "FULL",
-  "size_mult": 1.0,
+  "size_tier": "FLAT",
+  "size_mult": 0.0,
   "long_t": 0.52,
   "short_t": 0.48,
   "confidence": 0.185,
@@ -33,10 +33,10 @@
     "cb_regime": 0.5
   },
   "decision_critic": {
-    "is_cleared_to_trade": true,
-    "size_tier": "FULL",
-    "size_mult": 1.0,
-    "final_audited_signal": "SHORT",
+    "is_cleared_to_trade": false,
+    "size_tier": "FLAT",
+    "size_mult": 0.0,
+    "final_audited_signal": "FLAT",
     "evaluated_direction": "SHORT",
     "directional_probability": 0.5925,
     "min_required_probability": 0.53,
@@ -49,12 +49,14 @@
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
-    "fatal_flaws": [],
+    "fatal_flaws": [
+      "SESSION FILTER: current session is OFF_HOURS \u2014 entries only during London/New York."
+    ],
     "self_criticisms": [
       "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
-      "CRITIC WARNING: technical stack is bullish (tech_score=0.414) against a SHORT."
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.315) against a SHORT."
     ],
-    "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
+    "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
   },
   "ensemble_ml": {
     "p_ensemble_up": 0.4075,
@@ -165,11 +167,11 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3611.35,
-    "vwap_zscore": 1.39,
-    "poc": 3611.23,
-    "vah": 3612.94,
-    "val": 3610.21,
+    "vwap": 3612.9,
+    "vwap_zscore": 1.11,
+    "poc": 3611.91,
+    "vah": 3615.78,
+    "val": 3610.14,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.4
   },
@@ -203,13 +205,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BEARISH",
     "session": {
-      "session": "NEW_YORK",
-      "trade_ok": true,
-      "utc_hour": 14.72
+      "session": "OFF_HOURS",
+      "trade_ok": false,
+      "utc_hour": 20.25
     },
-    "tech_score": 0.414
+    "tech_score": 0.315
   },
   "news_blackout": {
     "blocked": false,
