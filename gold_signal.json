@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-26T06:14:38.784918+00:00",
-  "timestamp_epoch": 1798265678,
+  "timestamp": "2026-12-26T13:26:59.007133+00:00",
+  "timestamp_epoch": 1798291619,
   "symbol": "XAUUSD",
   "horizon_days": 20,
-  "p_up": 0.4105,
-  "p_down": 0.5895,
-  "signal": "FLAT",
+  "p_up": 0.4075,
+  "p_down": 0.5925,
+  "signal": "SHORT",
   "raw_signal": "SHORT",
-  "size_tier": "FLAT",
-  "size_mult": 0.0,
+  "size_tier": "FULL",
+  "size_mult": 1.0,
   "long_t": 0.52,
   "short_t": 0.48,
-  "confidence": 0.179,
+  "confidence": 0.185,
   "gold_price": 3646.7,
   "composite": -0.7461,
   "calibration": {
@@ -33,51 +33,50 @@
     "cb_regime": 0.5
   },
   "decision_critic": {
-    "is_cleared_to_trade": false,
-    "size_tier": "FLAT",
-    "size_mult": 0.0,
-    "final_audited_signal": "FLAT",
+    "is_cleared_to_trade": true,
+    "size_tier": "FULL",
+    "size_mult": 1.0,
+    "final_audited_signal": "SHORT",
     "evaluated_direction": "SHORT",
-    "directional_probability": 0.5895,
+    "directional_probability": 0.5925,
     "min_required_probability": 0.53,
     "quarter_probability": 0.5,
-    "mcda_score": 0.776,
+    "mcda_score": 0.783,
     "mcda_criteria_scores": {
       "macro_alignment": 0.6666666666666667,
       "ml_consensus": 0.953,
-      "news_sentiment_alignment": 0.3889,
+      "news_sentiment_alignment": 0.4412,
       "technical_trend": 1.0,
       "auction_location": 0.8
     },
-    "fatal_flaws": [
-      "SESSION FILTER: current session is ASIAN \u2014 entries only during London/New York."
-    ],
+    "fatal_flaws": [],
     "self_criticisms": [
-      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips."
+      "CRITIC WARNING: Structural central-bank reserve accumulation creates sticky long-term price support on dips.",
+      "CRITIC WARNING: technical stack is bullish (tech_score=0.514) against a SHORT."
     ],
-    "audit_verdict_summary": "TRADE REJECTED / STAND ASIDE (adversarial critic found fatal flaw)"
+    "audit_verdict_summary": "TRADE APPROVED \u2014 FULL SIZE (all criteria & adversarial checks passed)"
   },
   "ensemble_ml": {
-    "p_ensemble_up": 0.4105,
+    "p_ensemble_up": 0.4075,
     "p_linear_logistic": 0.4555,
     "p_boosted_ml": 0.5026,
-    "nlp_sentiment_score": -0.644
+    "nlp_sentiment_score": -0.674
   },
   "ai_sentiment": {
-    "sentiment_score": 0.1111,
-    "bullish_indicators": 10,
+    "sentiment_score": 0.0588,
+    "bullish_indicators": 9,
     "bearish_indicators": 8,
     "sample_headlines_analyzed": 14,
     "narrative_blend": {
-      "news": 0.111,
+      "news": 0.059,
       "youtube": 0.0,
       "papers": 0.0,
-      "blended": 0.056
+      "blended": 0.029
     },
     "narrative_zscore": {
-      "z": -1.932,
-      "mean": 0.381,
-      "std": 0.1685,
+      "z": -2.022,
+      "mean": 0.3788,
+      "std": 0.1728,
       "n": 12
     }
   },
@@ -166,11 +165,11 @@
   },
   "microstructure": {
     "data_source": "real_1m:kraken_paxg_1m",
-    "vwap": 3612.75,
-    "vwap_zscore": -1.07,
-    "poc": 3611.93,
-    "vah": 3615.83,
-    "val": 3609.88,
+    "vwap": 3611.15,
+    "vwap_zscore": 0.82,
+    "poc": 3612.43,
+    "vah": 3612.47,
+    "val": 3609.64,
     "audit_verdict": "STAND_ASIDE",
     "audit_confidence": 0.4
   },
@@ -187,11 +186,11 @@
     "resistance": 3881.2,
     "support": 3632.7,
     "mtf_trends": {
-      "M5": -1
+      "M5": 1
     },
-    "mtf_score": -1.0,
-    "mtf_aligned_bull": false,
-    "mtf_aligned_bear": true,
+    "mtf_score": 1.0,
+    "mtf_aligned_bull": true,
+    "mtf_aligned_bear": false,
     "market_structure": {
       "state": "UNKNOWN",
       "last_event": null
@@ -204,13 +203,13 @@
       "bullish": false,
       "bearish": false
     },
-    "candle_pattern": null,
+    "candle_pattern": "PIN_BAR_BULLISH",
     "session": {
-      "session": "ASIAN",
-      "trade_ok": false,
-      "utc_hour": 6.23
+      "session": "NEW_YORK",
+      "trade_ok": true,
+      "utc_hour": 13.43
     },
-    "tech_score": -0.186
+    "tech_score": 0.514
   },
   "news_blackout": {
     "blocked": false,
